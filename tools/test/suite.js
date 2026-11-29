@@ -906,12 +906,13 @@ async function engineSuite(name) {
       cogu: ['Working inventory = $12,000', 'Cost of goods used = $6,500', 'As a percent of sales = 28%'],
       goal: ['Goal (theoretical + 2) = 27.71%', 'Over goal by = 0.37 points', 'note: High. Look for red variances: too much going out.'],
       forecast: ['4-week average = $17,535', 'Last year plus 5% = $17,492.02', 'note: Then adjust for the time of year, the 10-day weather, local events and big catering orders.'],
+      opening: ['Labor percent you planned = 14.92%', 'Labor percent it turned out to be = 17.67%', 'Sales came in under the estimate by = 15.56%', 'note: Fewer sales than planned, so labor ran higher. Before you cut hours, keep the two rules: never fewer than 2 people, and a leader always in the store.'],
       labor: ['Labor percent = 14.92%', 'note: Too high? Go back to the shift lines. Try a quarter hour later start or earlier finish.'],
       loaf: ['Average sales per loaf = $16.50', 'Average bread per day = 143 loaves', '10 more loaves a day adds = $1,155 a week', 'The week becomes = $17,655'],
       week: ['Average bread per day = 143', 'Average sales per loaf = $16.50', 'Variance (actual minus theoretical) = 2.37 points', "note: Circle food cost: it's more than 2 points over theoretical."]
     };
     const found = await p.evaluate(() => [...document.querySelectorAll('.calc[data-calc]')].map(c => c.getAttribute('data-calc')).sort().join());
-    check('all seven practice boxes are on the page', found === Object.keys(WANT).sort().join(), found);
+    check('all eight practice boxes are on the page', found === Object.keys(WANT).sort().join(), found);
     for (const k of Object.keys(WANT)) {
       await show(k); await p.waitForTimeout(60);
       const got = await rows(k);
@@ -930,7 +931,7 @@ async function engineSuite(name) {
     const wild = await p.evaluate(() => { const bad = []; document.querySelectorAll('.calc[data-calc]').forEach(c => { for (const v of ['', '0', '-5', '1e9', '0.001', '7,5', '..', '1/2']) { c.querySelectorAll('input').forEach(i => { i.value = v; i.dispatchEvent(new Event('input', { bubbles: true })); }); const t = c.querySelector('.calc-out').textContent; if (!t || /NaN|Infinity|undefined|null/.test(t)) bad.push(c.getAttribute('data-calc') + ' with "' + v + '": ' + t.slice(0, 80)); } }); return bad; });
     check('no box ever shows NaN or Infinity, whatever is typed', wild.length === 0, wild.join(' | '));
     const inputs = await p.evaluate(() => [...document.querySelectorAll('.calc input')].map(i => ({ id: i.id, lab: !!document.querySelector('label[for="' + i.id + '"]') && document.querySelector('label[for="' + i.id + '"]').textContent.trim().length > 3, fs: parseFloat(getComputedStyle(i).fontSize), mode: i.getAttribute('inputmode') })));
-    check('every number box has a label, a number keypad, and type big enough that an iPhone does not zoom in', inputs.length === 24 && new Set(inputs.map(i => i.id)).size === 24 && inputs.every(i => i.lab && i.fs >= 16 && i.mode === 'decimal'), JSON.stringify(inputs.filter(i => !(i.lab && i.fs >= 16 && i.mode === 'decimal'))).slice(0, 200) + ' of ' + inputs.length);
+    check('every number box has a label, a number keypad, and type big enough that an iPhone does not zoom in', inputs.length === 27 && new Set(inputs.map(i => i.id)).size === 27 && inputs.every(i => i.lab && i.fs >= 16 && i.mode === 'decimal'), JSON.stringify(inputs.filter(i => !(i.lab && i.fs >= 16 && i.mode === 'decimal'))).slice(0, 200) + ' of ' + inputs.length);
     const ov = await overflow(p); check('practice math has no sideways scroll', ov <= 0, ov);
     check('no script errors', p.__errs.length === 0, p.__errs.join(' | '));
     await p.__close();
@@ -1474,6 +1475,17 @@ async function engineSuite(name) {
     const rowsNow = () => p.evaluate(() => [...document.querySelectorAll('#shift-list .srow')].map(b => ({ id: b.getAttribute('data-shift'), t: b.querySelector('b').textContent, s: b.querySelector('span').textContent, on: b.getClientRects().length > 0, done: b.classList.contains('done') })));
     let rows = await rowsNow();
     check('Run the shift lists every situation, all new', rows.length === SH.length && rows.every((r, i) => r.id === SH[i].id && r.t === SH[i].title && r.on && /New$/.test(r.s)) && (await txt(p, '#shift-count')) === `0 of ${SH.length} handled with every call right.`, JSON.stringify(rows).slice(0, 200));
+    {
+      /* the Manager level hides the Shift lead list, so the manager's situations must be listed under Manager too */
+      const mg = SH.filter(s => s.lv === 3);
+      await pickLevel(p, 3);
+      const m3 = await p.evaluate(() => ({ rows: [...document.querySelectorAll('#shift-list-3 .srow')].map(b => ({ id: b.getAttribute('data-shift'), t: b.querySelector('b').textContent, on: b.getClientRects().length > 0, h: b.getBoundingClientRect().height })), full: document.getElementById('shift-list').getClientRects().length > 0, side: document.documentElement.scrollWidth > innerWidth }));
+      check('the Manager level lists the manager situations', mg.length >= 2 && m3.rows.length === mg.length && m3.rows.every((r, i) => r.id === mg[i].id && r.t === mg[i].title && r.on && r.h >= 44) && !m3.full && !m3.side, JSON.stringify(m3));
+      await p.click(`#shift-list-3 .srow[data-shift="${mg[0].id}"]`); await p.waitForTimeout(350);
+      check('a manager situation opens from the Manager level', (await txt(p, '#sheet-title')) === mg[0].title, await txt(p, '#sheet-title'));
+      await p.keyboard.press('Escape'); await p.waitForTimeout(250);
+      await pickLevel(p, 2);
+    }
     check('twelve situations or more, two calls each, three choices, one right', SH.length >= 12 && SH.every(s => s.steps.length === 2 && s.steps.every(st => st.opts.length === 3 && st.opts.filter(o => o.ok).length === 1 && st.opts.every(o => o.t && o.why))));
     const longest = SH.reduce((n, s) => n + s.steps.filter(st => { const r = st.opts.find(o => o.ok); return st.opts.every(o => o === r || o.t.length < r.t.length); }).length, 0);
     check('the right call is not given away by being the longest choice', longest <= SH.length / 2, longest + ' of ' + SH.length * 2);

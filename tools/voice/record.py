@@ -147,7 +147,9 @@ def main():
         if strays or say.leftovers(say.normalize(x['text'])):
             sys.exit(f"STOP: {x['kind']}:{x['id']} has characters the voice cannot say: {strays}")
         was = log.get(x['key'])
-        done = was and was.get('sounds') == ps and was.get('voice') == args.voice and os.path.exists(os.path.join(args.out, x['key'] + '.mp3'))
+        here = os.path.exists(os.path.join(args.out, x['key'] + '.mp3'))
+        own = was and was.get('voice') == 'own' and here   # a person's own recording: kept while the words stay the same
+        done = own or (was and was.get('sounds') == ps and was.get('voice') == args.voice and here)
         plan.append((x, ps, bool(done)))
     todo = [(x, ps) for x, ps, done in plan if not done]
     sounds = sum(len(ps) for _, ps in todo)

@@ -173,6 +173,18 @@ var CALCS = {
       var avg = (v.w1 + v.w2 + v.w3 + v.w4) / 4, grow = v.ly * (1 + v.up / 100);
       return [{l:"4-week average", r:money(avg), ok:true}, {l:"Last year plus " + num(v.up) + "%", r:money(grow), ok:true}, {t:"Then adjust for the time of year, the 10-day weather, local events and big catering orders."}];
     }},
+  opening:{title:"Try it: a day with no history", note:"Practice, not from the training. The starting numbers are made up. Type the estimate you were given, then what the day really sold.",
+    fields:[{k:"e", label:"The day's sales estimate you were given", v:2250, m:1}, {k:"pay", label:"Everyone's pay for the day, added up", v:335.75, m:1}, {k:"a", label:"What the day really sold", v:1900, m:1}],
+    out:function(v){
+      if (!(v.e > 0)) return [{t:"The estimate has to be more than 0."}];
+      var rows = [{l:"Labor percent you planned", r:pct(v.pay / v.e * 100)}];
+      if (!(v.a > 0)) return rows.concat([{t:"Type what the day sold once you know it."}]);
+      var off = Math.round((v.a - v.e) / v.e * 10000) / 100;
+      rows.push({l:"Labor percent it turned out to be", r:pct(v.pay / v.a * 100), ok:true});
+      rows.push({l:off < 0 ? "Sales came in under the estimate by" : (off > 0 ? "Sales came in over the estimate by" : "Sales matched the estimate"), r:off === 0 ? "" : pct(Math.abs(off))});
+      rows.push({t:off < 0 ? "Fewer sales than planned, so labor ran higher. Before you cut hours, keep the two rules: never fewer than 2 people, and a leader always in the store." : (off > 0 ? "More sales than planned. Was the line slow, or did checklists slip? That hour may need one more person next time." : "Right on the estimate. Use this day as the starting number for the same day next week.")});
+      return rows;
+    }},
   labor:{title:"Try it: labor percent for a day", note:"Starts with the video's Monday. Change either number.",
     fields:[{k:"pay", label:"Everyone's pay for the day, added up", v:335.75, m:1}, {k:"s", label:"Forecasted sales for the day", v:2250, m:1}],
     out:function(v){

@@ -36,7 +36,7 @@ The files at the top (`index.html`, `sw.js`, the manifest and icons) are the liv
 - `tools/pics.py` draws the station diagrams and `tools/pics_mgr.py` the rest of the course's. They measure every label and stop the build if one would run past its box or the picture's edge.
 - `tools/make.sh VERSION` builds everything into `dist/`: one file for claude.ai (`dist/artifact.html`) and the site (`dist/site/`), with fonts built in, an offline worker named for the version, and a baked copy that still reads when scripts are off.
 - `tools/test/suite.js` taps through the built site in Chromium, WebKit and Firefox the way a person would and fails loudly if anything is off: every sub built right and wrong, hot subs in the order they're made, every way to practice, every quiz and every training card, the put-in-order games, the levels, the tick lists, the practice math against the training's numbers, the day clock, the read-aloud, today's session, the walkthroughs, Run the shift, notes, backup and restore, no voice, no storage, no motion, no scripts, tap sizes, contrast, picture labels, and nothing wider than the screen.
-- `tools/test/planted.js` breaks a copy of the site thirty-five ways on purpose to prove the suite catches each one.
+- `tools/test/planted.js` breaks a copy of the site thirty-seven ways on purpose to prove the suite catches each one.
 - `audio/` holds the recordings: one small MP3 for each fixed thing the page says, about a thousand of them. Each file is named by a fingerprint of the exact words, which the page works out the same way, so a recording can never be played for words that have since changed.
 - `tools/voice/` makes them:
   - `census.js` asks the built page for the list of everything it can say (`dist/spoken.json`).
@@ -47,9 +47,9 @@ The files at the top (`index.html`, `sw.js`, the manifest and icons) are the liv
 ## To change something
 
 1. Edit the piece in `src/` (a fact about a sub lives in `src/js/10-data.js`; a training question lives in `src/js/12-train.js` or one of the `14*.js` files; a card's words live in `src/include/train-*.html`).
-2. `bash tools/make.sh 2026-11-13a` with a new version name.
+2. `bash tools/make.sh 2026-11-29a` with a new version name.
 3. If words that get read out loud changed, record them again (below), then run `make.sh` once more so the site lists the new files. Skip this and the changed pieces are simply read by the device's own voice.
-4. `node tools/test/suite.js --version 2026-11-13a` and get the line that starts `ALL_CHECKS_PASSED`. It fails if something the page says has no recording; add `--allow-unrecorded` to let that pass.
+4. `node tools/test/suite.js --version 2026-11-29a` and get the line that starts `ALL_CHECKS_PASSED`. It fails if something the page says has no recording; add `--allow-unrecorded` to let that pass.
 5. Copy the files in `dist/site/` (not the `audio` link) over the files at the top of this repo, and push.
 
 Needs Python 3 and Node, each with Playwright and its browsers.
@@ -61,4 +61,4 @@ Needs Python 3 and Node, each with Playwright and its browsers.
 
 It needs `pip install kokoro-onnx soundfile`, `ffmpeg`, the two model files from the kokoro-onnx project's "model-files-v1.0" release on GitHub, and the two dictionary files from the `misaki` package on PyPI (`misaki/data/` inside the wheel). Only pieces whose words or sounds changed are recorded, so a small edit takes seconds. A word that comes out wrong is fixed in `say.py`: add it to `OWN` with the sounds it should have.
 
-The voice is Kokoro-82M, voice "af_heart" (Apache 2.0, hexgrad). The pronunciation dictionary and the rules `g2p.py` follows are from misaki (Apache 2.0, hexgrad). The model runs through kokoro-onnx (MIT, thewh1teagle). None of them is in this repo; only the recordings they made are.
+Most of the voice is Kokoro-82M, voice "af_heart" (Apache 2.0, hexgrad). The subs, the walkthrough steps, the "in order" games and Run the shift are read in a person's own voice instead (marked `"voice": "own"` in `recorded.json`); `record.py` leaves those files alone while their words stay the same, and if the words change it records the new words in the Kokoro voice. The pronunciation dictionary and the rules `g2p.py` follows are from misaki (Apache 2.0, hexgrad). The model runs through kokoro-onnx (MIT, thewh1teagle). None of them is in this repo; only the recordings they made are.

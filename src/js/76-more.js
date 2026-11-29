@@ -3,20 +3,26 @@
 var SHIFT_KEY = "jm-shift-v1";
 var shiftDone = load(SHIFT_KEY, {}) || {};
 function shiftById(id){ return SHIFTS.filter(function(s){ return s.id === id; })[0]; }
+function shiftRow(s, tag){
+  var d = shiftDone[s.id], best = d ? d.best : -1;
+  var b = h("button", {class:"srow" + (best === s.steps.length ? " done" : ""), "data-shift":s.id}, [
+    h("b", {text:s.title}),
+    h("span", {text:(tag && s.lv === 3 ? "Manager. " : "") + (best < 0 ? "New" : best + " of " + s.steps.length + " right, best try")})
+  ]);
+  b.addEventListener("click", function(){ openSheet({type:"shift", id:s.id, step:0, score:0}); });
+  return b;
+}
 function renderShiftList(){
   var box = $("shift-list"); if (!box) return;
   clear(box);
   var done = 0;
   SHIFTS.forEach(function(s){
-    var d = shiftDone[s.id], best = d ? d.best : -1;
-    if (best === s.steps.length) done++;
-    var b = h("button", {class:"srow" + (best === s.steps.length ? " done" : ""), "data-shift":s.id}, [
-      h("b", {text:s.title}),
-      h("span", {text:(s.lv === 3 ? "Manager. " : "") + (best < 0 ? "New" : best + " of " + s.steps.length + " right, best try")})
-    ]);
-    b.addEventListener("click", function(){ openSheet({type:"shift", id:s.id, step:0, score:0}); });
-    box.appendChild(b);
+    if (shiftDone[s.id] && shiftDone[s.id].best === s.steps.length) done++;
+    box.appendChild(shiftRow(s, true));
   });
+  /* the manager's situations sit in the Shift lead list, which is hidden while the Manager level shows: list them there too */
+  var box3 = $("shift-list-3");
+  if (box3){ clear(box3); SHIFTS.forEach(function(s){ if (s.lv === 3) box3.appendChild(shiftRow(s, false)); }); }
   var line = $("shift-count");
   if (line) line.textContent = done + " of " + SHIFTS.length + " handled with every call right.";
 }

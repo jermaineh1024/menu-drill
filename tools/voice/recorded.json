@@ -52,10 +52,9 @@
 "016f8e6d43a6dcb2": {
 "id": "grill-2",
 "kind": "shiftwhy",
-"peak": 0.64,
-"seconds": 11.04,
+"seconds": 12.49,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ˈiʧ stˈAʃən sˈɛz ði ˈɔɹdəɹ tə ðə nˈɛkst wˈʌn. sˈA ɪt dˌWn ðə lˈIn: wˌʌt ðə sˈʌb ɪz ænd hˌu ɪts fɔɹ. ðə spɹˈɪŋkᵊləɹ tˈɛlz ðə ɹˈæpəɹ, ðə ɹˈæpəɹ tˈɛlz ðə kæʃˈɪɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "019a24d2aa1d5e28": {
 "id": "p4",
@@ -89,9 +88,9 @@
 "0246f1d02e1ab8e7": {
 "id": "steak-1",
 "kind": "step",
-"seconds": 14.85,
+"seconds": 14.99,
 "sounds": "stˈɛp wˈʌn. bɹˈɛd ˌɔn ðə ɡɹˈɪl tə tˈɛmpəɹ. ðə pɹˌikˈʌt lˈOf ɡˈOz ˌɔn ðə ɡɹˈɪl bˈɑTəm sˈId dˌWn, tə wˈɔɹm ɪt, nˌɑt tˈOst ɪt. ˈOpᵊn ænd klˈOz ɪt fˈɜɹst sˌO ðə hˈit kæn ɹˈiʧ ðə mˈɪdᵊl. kˈip tˈɜɹnɪŋ ɪt θɹu ðə hˈOl kˈʊk, ænd lˈiv ɪt ˌɔn æz lˈɔŋ æz ju kˈæn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "0256bc3ce0f9d157": {
 "id": "o-chart",
@@ -131,9 +130,9 @@
 "049308cef285dcf1": {
 "id": "42",
 "kind": "sub",
-"seconds": 15.44,
+"seconds": 16.35,
 "sounds": "nˈʌmbəɹ fˈɔɹTi tˈu. ʧəpˈOtlA ʧˈɪkən. ˌɔn ðə lˈɪd fˈɜɹst: ʧəpˈOtlA mˈAO. ˌɔn ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, ʧˈɪkən. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs, wɪð ʧəpˈOtlA mˈAO ˌɔn ðə lˈɪd bəfˈɔɹ ðə mˈit hˈɪts ðə ɡɹˈɪl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "04fd3b914e48e615": {
 "id": "p62",
@@ -181,10 +180,9 @@
 "05980ad5bc866d21": {
 "id": "walkin-1",
 "kind": "shiftwhy",
-"peak": 0.71,
-"seconds": 11.94,
+"seconds": 11.44,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ˈɛvɹiwən stˈɑps ænd kˈʌmz tə ðə fɹˈʌnt lˈIn. kˈʌstəməɹz fˈɜɹst. wˌɛn ɐ ɡˈɛst wˈɔks ˈɪn, ˈɛvɹiwən stˈɑps wˌʌt ðɛɹ dˈuɪŋ ænd kˈʌmz tə ðə fɹˈʌnt lˈIn. ðə tɹˈAnɪŋ kˈɔlz ðæt ɐ mˈʌst.",
-"voice": "af_heart"
+"voice": "own"
 },
 "05a68fca09bcbdb0": {
 "id": "b34",
@@ -378,9 +376,9 @@
 "0c85980bb4786321": {
 "id": "steak-7",
 "kind": "step",
-"seconds": 11.77,
+"seconds": 11.31,
 "sounds": "stˈɛp sˈɛvən. ˈʌnjᵊnz ænd pˈɛpəɹz ˌɔn tˈɑp, bɹˈAk ˈAt mˈɔɹ. pˌʊt ðə pˈɛpəɹz ænd ˈʌnjᵊnz ˌɔn tˈɑp ʌv ðə stˈAk ænd bɹˈAk ɪt ˈAt mˈɔɹ tˈImz, ðə sˈAm fˈɔɹ ænd fˈɔɹ æz bəfˈɔɹ. ðˌæts sˌɪkstˈin ɪn ˈɔl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "0cdbac5d75126427": {
 "id": "c23",
@@ -484,25 +482,23 @@
 "0f0b8931a79b02f5": {
 "id": "forecast-2",
 "kind": "shift",
-"peak": 0.76,
-"seconds": 16.83,
+"seconds": 17.37,
 "sounds": "ðˈɛn ju ɹəmˈɛmbəɹ ðɛɹ ɪz ɐ hˈI skˈul fˈʊtbˌɔl ɡˈAm fɹˈIdˌA nˈIt, ænd ɹˈAn ɪz fˈɔɹkˌæst fɔɹ sˈæTəɹdˌA. wˌʌt dˈu ju dˈu wɪð ðˈæt? wˈʌn. nˈʌθɪŋ. fˈɔɹ wˈiks ʌv sˈAlz ˌɔlɹˈɛdi ˈævəɹɪʤ ˈWt ɡˈAmz ænd wˈɛðəɹ. tˈu. əʤˈʌst ðə fˈɔɹkˌæst fɔɹ wˌʌt ju nˈO. θɹˈi. lˈɛt kɹˈʌnʧtˌIm dəsˈId.",
-"voice": "af_heart"
+"voice": "own"
 },
 "0f1808714563c17e": {
 "id": "tuna",
 "kind": "game",
-"seconds": 10.48,
+"seconds": 9.25,
 "sounds": "ɐ bˈæʧ ʌv tˈunə, ɪn ˈɔɹdəɹ. bɹˈAk dˌWn ðə tˈunə, wˈʌn pˈWʧ æt ɐ tˈIm. mˈɪks ðə tˈu tˈunəz təɡˈɛðəɹ. blˈæk pˈɛpəɹ. sˈɛləɹi. mˈAO. pˈæn ɪt, dˈAt ɪt, ɹˈɛst ɪt ˌOvəɹnˈIt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "0f7e6ff588b00b93": {
 "id": "two-1",
 "kind": "shift",
-"peak": 0.65,
-"seconds": 18.12,
+"seconds": 19.77,
 "sounds": "ˌɪts ˈAt θˈɜɹTi æt nˈIt ænd slˈO. ðˌɛɹ ɑɹ tˈu ʌv ju lˈɛft. jˌʊɹ klˈOsəɹ ˈæsks tə ɡˌO hˈOm ˈɜɹli. wˌʌt dˈu ju sˈA? wˈʌn. jˈɛs. ˌɪts slˈO, ænd ɪt sˈAvz lˈAbəɹ. tˈu. nˈO. nˈɛvəɹ fjˈuəɹ ðən tˈu pˈipᵊl, θɹu klˈOzɪŋ. θɹˈi. jˈɛs, wˈʌns ðə dˈInɪŋ ɹˈum ænd ðə bˈæθɹˌumz ɑɹ mˈɑpt ænd ðə tɹˈæʃ ɪz ˈWt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "0f93bd5ba9e5cf22": {
 "id": "42-number",
@@ -851,10 +847,9 @@
 "18d784720bc5b80f": {
 "id": "short-2",
 "kind": "shift",
-"peak": 0.6,
-"seconds": 19.28,
+"seconds": 20.32,
 "sounds": "tˈɛn mˈɪnəts ˈɪn, ðə spɹˈɪŋkᵊləɹ ɪz fˈɔlɪŋ bəhˈInd. fˈɔɹ sˈʌbz ɑɹ wˈATɪŋ æt ðə spɹˈɪŋkᵊlɪŋ bˈɔɹd. wˌʌt nˈW? wˈʌn. slˈO dˌWn, stˈɑp slˈIsɪŋ, ænd hˈɛlp spɹˈɪŋkəl. tˈu. kˈip slˈIsɪŋ, sˌO ðə nˈɛkst sˈʌbz ɑɹ ɹˈɛdi wˌɛn ðə spɹˈɪŋkᵊləɹ kˈɛʧᵻz ˌʌp. θɹˈi. tˈɛl ðə spɹˈɪŋkᵊləɹ tə spˈid ˌʌp, ænd kˈip ðə sˈʌbz kˈʌmɪŋ æt ðə sˈAm pˈAs.",
-"voice": "af_heart"
+"voice": "own"
 },
 "18db14a550baf589": {
 "id": "h8",
@@ -873,10 +868,9 @@
 "1937af68c35de2a8": {
 "id": "lastguest-1",
 "kind": "shift",
-"peak": 0.68,
-"seconds": 19.44,
+"seconds": 20.38,
 "sounds": "ˌɪts fˈIv mˈɪnəts tə klˈOz. ðə ɡɹˈɪl hæz bɪn pɹˌiklˈind wɪð ˈYl ænd ɐ skɹˈin. ɐ ɡˈɛst wˈɔks ɪn ænd ˈɔɹdəɹz ɐ hˈɑt sˈʌb. wˌʌt dˈu ju dˈu? wˈʌn. mˌAk ɪt, ænd klˈin ðə ɡɹˈɪl əɡˈɛn ˈæftəɹ. tˈu. ˈɔfəɹ ðˌɛm ɐ kˈOld sˈʌb ɪnstˈɛd, bəkˈʌz ðə ɡɹˈɪl ɪz ˌɔlɹˈɛdi klˈin fɔɹ ðə nˈIt. θɹˈi. tˈɛl ðˌɛm ðə ɡɹˈɪl ɪz klˈOzd fɔɹ ðə nˈIt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "19b9423f7835ce30": {
 "id": "h28",
@@ -903,10 +897,9 @@
 "19efc6a79d659b08": {
 "id": "grill-1",
 "kind": "shift",
-"peak": 0.65,
-"seconds": 18.21,
+"seconds": 18.18,
 "sounds": "ˌɪts ðə dˈɪnəɹ ɹˈʌʃ. hˈɑt sˈʌb tˈɪkəts ɑɹ stˈækɪŋ ˌʌp æt ðə ɡɹˈɪl, ænd ðə kˈOld lˈIn ɪz mˈuvɪŋ fˈIn. hˌu dˈu ju mˈuv? wˈʌn. nˈObˌɑdi. hˈɑt sˈʌbz tˈAk lˈɔŋɡəɹ, ænd ɡˈɛsts nˈO ðˈæt. tˈu. sˈɛnd ðə ɹˈæpəɹ tə hˈɛlp ðə ɡɹˈɪl. θɹˈi. lˈiv ðə slˈIsəɹ ænd tˈAk ˈOvəɹ ðə ɡɹˈɪl jəɹsˈɛlf ˌʌntˈɪl ðə tˈɪkəts ɑɹ ɡˈɔn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "1a02a49260775d35": {
 "id": "o-defrost",
@@ -1002,9 +995,9 @@
 "1c7a5dc1f937f20f": {
 "id": "1",
 "kind": "sub",
-"seconds": 11.63,
+"seconds": 12.43,
 "sounds": "nˈʌmbəɹ wˈʌn. bˌiˌɛltˈi. bˈAkən, lˈɛTəs, təmˈATOz, mˈAO. bˈAkən, lˈɛTəs, təmˈATO, mˈAO. ðə wˈʌn kˈOld sˈʌb ðæt ɪz nˌɑt mˈIks wˈA bI dəfˈɔlt. ˈæd ɪt ˈOnli ɪf ðə ɡˈɛst ˈæsks.",
-"voice": "af_heart"
+"voice": "own"
 },
 "1cb4d8649b81f01b": {
 "id": "64-number",
@@ -1132,32 +1125,30 @@
 "20b1be2feac1357f": {
 "id": "wrap",
 "kind": "game",
-"seconds": 15.51,
+"seconds": 13.51,
 "sounds": "ðə ɹˈæp, ɪn ˈɔɹdəɹ. fˈɔɹ fˈɪŋɡəɹz ˌʌndəɹnˈiθ, θˈʌmz ˌɔn tˈɑp. kˈʌt ɪt, ðˈɛn ʧˈɛk ðə sˈɛntəɹ. pˈɪnʧ, pˈʊl ˈOvəɹ, pˈʌnʧ. ɡɹˈæb, pˈʊl bˈæk. kwˈɔɹTəɹ tˈɜɹn. fˈOld ɪt ˈɪn, fˈOld ɪt ˈɪn. ɹˈOl fˈɔɹwəɹd: bˈɑTəm, sˈId, tˈɑp. fˈɪnəʃ ɪn jʊɹ dˈɑmənənt hˈænd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "20ce5df7c2f6f4a9": {
 "id": "walkin-2",
 "kind": "shift",
-"peak": 0.75,
-"seconds": 14.98,
+"seconds": 14.79,
 "sounds": "ðə ɡˈɛst lˈivz hˈæpi. ðə stˈɔɹ ɪz kwˈIət əɡˈɛn, ænd tˈu pˈipᵊl ɑɹ stˈændɪŋ əɹˈWnd. wˌʌt dˈʌz ɐ ɡˈʊd lˈid dˈu? wˈʌn. lˈɛt ðˌɛm ɹˈɛst ˌʌntˈɪl ðə nˈɛkst ɡˈɛst, sˈɪns ðA hæv ˈɜɹnd ɪt. tˈu. sˈɛnd wˈʌn ʌv ðˌɛm hˈOm. θɹˈi. ɹˈæli ðə tˈim əɹˈWnd ðə ʧˈɛklˌɪst.",
-"voice": "af_heart"
+"voice": "own"
 },
 "2135bf8b66a6be95": {
 "id": "4",
 "kind": "sub",
-"seconds": 15.77,
+"seconds": 15.07,
 "sounds": "nˈʌmbəɹ fˈɔɹ. ðə nˈʌmbəɹ fˈɔɹ. pɹˈOvəlˌOn, pɹəʃutˈini, kˌæpəkˈOlə. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ʤˈɜɹzi ʃˈɔɹz fˈAvəɹət (ðə nˈʌmbəɹ tˈu) wɪð pɹəʃutˈini ɪnstˈɛd ʌv hˈæm.",
-"voice": "af_heart"
+"voice": "own"
 },
 "219ef74d861cab64": {
 "id": "short-2",
 "kind": "shiftwhy",
-"peak": 0.56,
-"seconds": 12.43,
+"seconds": 14.76,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: slˈO dˌWn, stˈɑp slˈIsɪŋ, ænd hˈɛlp spɹˈɪŋkəl. ðˌæt ɪz kˈɔlɪŋ ɐn ˈɔdəbəl: ʧˈAnʤɪŋ ðə plˈA. ðə slˈIsəɹ slˈOz wˌɛn ðə spɹˈɪŋkᵊləɹ ɔɹ ɹˈæpəɹ bˈæks ˌʌp, ænd kæn stˈɑp slˈIsɪŋ tə hˈɛlp.",
-"voice": "af_heart"
+"voice": "own"
 },
 "21e21e8df0eb9522": {
 "id": "e18",
@@ -1346,17 +1337,16 @@
 "278e49b26ffb49ad": {
 "id": "steak-3",
 "kind": "step",
-"seconds": 9.48,
+"seconds": 9.17,
 "sounds": "stˈɛp θɹˈi. ˈʌnjᵊnz dˌWn, æz lˈɔŋ æz ðə bɹˈɛd. jˈuzɪŋ ðə lˈɛŋθ ʌv ðə bɹˈɛd ˌɔn ðə ɡɹˈɪl æz jʊɹ ɡˈId, spɹˈɛd ˈWt wˈʌn pYnt tˈu fˈIv ˈWnsᵻz ʌv ˈʌnjᵊnz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "27ac190dc7754d70": {
 "id": "steam-1",
 "kind": "shift",
-"peak": 0.67,
-"seconds": 21.81,
+"seconds": 21.63,
 "sounds": "ˌɪts tˈu θˈɜɹTi. ðə mˈitbˌɔlz ɪn ðə stˈim tˈAbᵊl ɹˈid wˈʌn hˈʌndɹəd twˈɛnti dəɡɹˈiz. ðə lˈɔɡ ʃˈOz ðA hæv bɪn ˈʌndəɹ wˈʌn hˈʌndɹəd θˈɜɹTi fˈIv sˈɪns tˈɛn ðɪs mˈɔɹnɪŋ. wˌʌt dˈu ju dˈu? wˈʌn. tˈɜɹn ðə stˈim tˈAbᵊl ˌʌp ænd kˈip sˈɜɹvɪŋ. tˈu. θɹˈO ðˌɛm ˈWt. θɹˈi. ɹihˈit ðˌɛm tə wˈʌn hˈʌndɹəd sˈɪksti fˈIv dəɡɹˈiz fɔɹ fˌɪftˈin sˈɛkəndz ænd pˌʊt ðˌɛm bˈæk ɪn ðə stˈim tˈAbᵊl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "27fa5a24f06f65ec": {
 "id": "i16",
@@ -1439,10 +1429,9 @@
 "2c8a50e092a76257": {
 "id": "lastguest-2",
 "kind": "shift",
-"peak": 0.63,
-"seconds": 17.01,
+"seconds": 15.1,
 "sounds": "ɹˈIt bəhˈInd ðˌɛm, ənˈʌðəɹ ɡˈɛst wˈɑnts ɐ kˈOld sˈʌb. ðə slˈIsəɹ ɪz əpˈɑɹt fɔɹ klˈinɪŋ. wˌʌt nˈW? wˈʌn. əpˈɑləʤˌIz ænd sˈA ðə slˈIsəɹ ɪz dˌWn. tˈu. pˌʊt ɪt bˈæk təɡˈɛðəɹ kwˈɪkli ænd sˈɜɹv ðˌɛm. θɹˈi. mˌAk ðə sˈʌb fɹʌm wəTˈɛvəɹ ɪz ˌɔlɹˈɛdi slˈIst ænd sˈɪTɪŋ ɪn ðə kˈAs.",
-"voice": "af_heart"
+"voice": "own"
 },
 "2c95a12ed9b6ac92": {
 "id": "m21",
@@ -1707,9 +1696,9 @@
 "3522c1ed80df4b42": {
 "id": "16",
 "kind": "sub",
-"seconds": 14.35,
+"seconds": 12.72,
 "sounds": "nˈʌmbəɹ sˌɪkstˈin. mˈIks ʧˈɪkən fˈɪli. ˌɔn ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, ʧˈɪkən. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. nˈʌθɪŋ ˈædᵻd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "3558f60e37f79f66": {
 "id": "o-wrapx",
@@ -1728,18 +1717,16 @@
 "3594cff0a0542de5": {
 "id": "temps-2",
 "kind": "shift",
-"peak": 0.61,
-"seconds": 18.52,
+"seconds": 18.36,
 "sounds": "nˈɛkst ɪz ðə mˈitbˌɔlz. ði ˈOnli θəɹmˈɑməTəɹ wəðˈɪn ɹˈiʧ ɪz ði ˌɪnfɹəɹˈɛd ɡˈʌn. kˌæn ju jˈuz ɪt fɔɹ ði ɪnsˈId tˈɛmpəɹəʧəɹ? wˈʌn. jˈɛs, ɪf ju hˈOld ɪt klˈOz ænd ˈAm æt ðə sˈɛntəɹ ʌv ðə pˈæn. tˈu. nˈO. ˌɪt ɹˈidz sˈɜɹfəsᵻz ˈOnli. ɡˌɛt ɐ klˈin pɹˈOb. θɹˈi. jˈɛs, ɪf ju stˈɜɹ ðə mˈitbˌɔlz fˈɜɹst.",
-"voice": "af_heart"
+"voice": "own"
 },
 "35ad09b5fbccef71": {
 "id": "steam-2",
 "kind": "shiftwhy",
-"peak": 0.54,
-"seconds": 18.9,
+"seconds": 15.7,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: wˈʌn hˈʌndɹəd sˈɪksti fˈIv dəɡɹˈiz ɪnsˈId fɔɹ fˌɪftˈin sˈɛkəndz, ðˈɛn hˈOld æt wˈʌn hˈʌndɹəd θˈɜɹTi fˈIv. mˈitbˌɔlz, təmˈATO sˈɔs ænd sˈups ɑɹ hˈiTᵻd, ænd ɹihˈiTᵻd, tə wˈʌn hˈʌndɹəd sˈɪksti fˈIv dəɡɹˈiz ɪnsˈId fɔɹ fˌɪftˈin sˈɛkəndz. wˈʌns hˈiTᵻd ðA hˈOld æt wˈʌn hˈʌndɹəd θˈɜɹTi fˈIv ɔɹ hˈIəɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "35db447c10ace959": {
 "id": "p1",
@@ -1779,17 +1766,16 @@
 "3779b194fe7ece3e": {
 "id": "10",
 "kind": "sub",
-"seconds": 13.39,
+"seconds": 13.3,
 "sounds": "nˈʌmbəɹ tˈɛn. tˈunə fˈɪʃ. tˈunə sˈæləd. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. tˈunə sˈæləd mˌAd ɪn ðə stˈɔɹ. nˈO ʧˈiz. mˈIks wˈA.",
-"voice": "af_heart"
+"voice": "own"
 },
 "37bad5c7990d4f63": {
 "id": "56",
 "kind": "sub",
-"peak": 0.99,
-"seconds": 17.22,
+"seconds": 16.8,
 "sounds": "nˈʌmbəɹ fˈɪfti sˈɪks. ðə bˈɪɡ kəhˈunə. ˌɔn ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, mˈʌʃɹˌumz, hˌɑləpˈAnjOz, stˈAk. ˈɛkstɹə wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs plˈʌs mˈʌʃɹˌumz, hˌɑləpˈAnjOz ænd ˈɛkstɹə ʧˈiz: fˈɔɹ slˈIsᵻz ˌɔn ɐ ɹˈɛɡjələɹ, nˌɑt θɹˈi.",
-"voice": "af_heart"
+"voice": "own"
 },
 "3858df02325da21b": {
 "id": "b28",
@@ -1808,10 +1794,9 @@
 "38a4d7a82d2c507a": {
 "id": "cash-1",
 "kind": "shiftwhy",
-"peak": 0.56,
-"seconds": 13.95,
+"seconds": 14.5,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ʧˈɛk ɪt, lˈA ɪt ˌɔn ðə dɹˈɔɹ, mˌAk ʧˈAnʤ, ðˈɛn pˌʊt ɪt əwˈA. lˈA ðə ɡˈɛsts bˈɪlz ˌɔn ðə dɹˈɔɹ, nˌɑt ɪn ðə slˈɑts. mˌAk ðə ʧˈAnʤ, ðˈɛn pˌʊt ðə bˈɪlz əwˈA. fˈɪftiz ænd hˈʌndɹədz ɡɛt ʧˈɛkt, ðˈɛn pˌʊt əwˈA ˈWt ʌv sˈIt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "38ed11341dc46789": {
 "id": "f7",
@@ -1844,10 +1829,9 @@
 "396d5441908c0f99": {
 "id": "red-2",
 "kind": "shiftwhy",
-"peak": 0.67,
-"seconds": 13.97,
+"seconds": 13.24,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ˌɪn ˌɑpəɹˈAʃənz: hˌW ðə stˈɔɹ ɪz bˈiɪŋ ɹˈʌn. ˌɪf ɪts nˈʌn ʌv ðˈOz, ðə ɹəpˈɔɹt ɪz ˈækjəɹət, ænd ði ˈænsəɹ ɪz ɪn ˌɑpəɹˈAʃənz. sˈɛvənti ˈAt pˈWndz ɪz əbˈWt ɐ hˈOl tˈɜɹki ɐ dˈA ˌOvəɹpˈɔɹʃənd ɔɹ wˈAstᵻd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "39a472e7b40188b6": {
 "id": "o52",
@@ -1902,9 +1886,9 @@
 "3b15503d01364508": {
 "id": "26",
 "kind": "sub",
-"seconds": 18.69,
+"seconds": 17.58,
 "sounds": "nˈʌmbəɹ twˈɛnti sˈɪks. ʧˈɪkən bˈAkən ɹˈænʧ. ˌɔn ðə lˈɪd fˈɜɹst: ɹˈænʧ, bˈAkən, təmˈATOz. ˌɔn ðə ɡɹˈɪl: ʧˈɪkən. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. lˈɛTəs tə fˈɪnəʃ. ɹˈænʧ ɪz ðə twˈɛnti sˈɪks. ɹˈænʧ, bˈAkən ænd təmˈATOz ɡˌO ˌɔn ðə lˈɪd fˈɜɹst. ʧˈɪkən ænd ʧˈiz kˈʌm ˈɔf ðə ɡɹˈɪl, ænd lˈɛTəs fˈɪnəʃᵻz ɪt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "3ba3ab6797984b3c": {
 "id": "g32",
@@ -2008,10 +1992,9 @@
 "3f440b3e78668f65": {
 "id": "temps-2",
 "kind": "shiftwhy",
-"peak": 0.57,
-"seconds": 15.5,
+"seconds": 15.31,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: nˈO. ˌɪt ɹˈidz sˈɜɹfəsᵻz ˈOnli. ɡˌɛt ɐ klˈin pɹˈOb. ˌɪnfɹəɹˈɛd ɡˈʌn: sˈɜɹfəs tˈɛmps ˈOnli, lˈIk ðə ɡɹˈɪl tˈɑp. nˈɛvəɹ fɔɹ ɐn ɪntˈɜɹnəl tˈɛmpəɹəʧəɹ. wˈɔʃ, ɹˈɪns ænd sˈænətˌIz ðə θəɹmˈɑməTəɹ bəfˈɔɹ jˈus ænd bətwˈin jˈusᵻz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "3f864a90b9d9735a": {
 "id": "o44",
@@ -2052,10 +2035,9 @@
 "41f2cb6f23fb021b": {
 "id": "forecast-2",
 "kind": "shiftwhy",
-"peak": 0.53,
-"seconds": 11.53,
+"seconds": 10.24,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: əʤˈʌst ðə fˈɔɹkˌæst fɔɹ wˌʌt ju nˈO. ðˈɛn əʤˈʌst fɔɹ wˌʌt ju nˈO: tˈIm ʌv jˈɪɹ, wˈɛðəɹ, kəmjˈunəTi əvˈɛnts, lˈɑɹʤ kˈATəɹɪŋ ˈɔɹdəɹz. lˈAbəɹ ʃˌʊd nˈɛvəɹ bi ɐ səɹpɹˈIz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "42588c3c78368f9a": {
 "id": "a19",
@@ -2074,9 +2056,9 @@
 "4334ef042a7a4e17": {
 "id": "cut-1",
 "kind": "step",
-"seconds": 17.42,
+"seconds": 18.83,
 "sounds": "stˈɛp wˈʌn. kˈʌp, ˌʌp, dˌWn. kˈʌp jʊɹ hˈænd wɪð ˈɔl fˈIv fˈɪŋɡəɹz ˈOvəɹ ðə blˈAd, bɹˈɪŋ ðə nˈIf ˌʌp tə jʊɹ hˈænd, ðˈɛn dˌWn ˌɔn ðə sˈʌb. ʤˈɛntli pɹˈɛs dˌWn ˌɔn ðə sˈʌbz lˈɪd ænd kˈʌt wɪð ɐ sˈɔɪŋ mˈOʃən, kwˈɪkli ænd nˈitli, wəðˈWt kˈʌTɪŋ ðə pˈApəɹ. wˈɑʧ jʊɹ θˈʌm ænd pˈɪŋki: ðA ɡɛt hˈɜɹt ðə mˈOst.",
-"voice": "af_heart"
+"voice": "own"
 },
 "4358d6abc50bde6e": {
 "id": "o14",
@@ -2316,10 +2298,9 @@
 "4de22b5689c960fb": {
 "id": "forecast-1",
 "kind": "shiftwhy",
-"peak": 0.6,
-"seconds": 8.31,
+"seconds": 7.03,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ðˌA əɡɹˈi, sˌO ðə fˈɔɹkˌæst ɪz ɹˈizənəbᵊl. bˈOθ lˈænd klˈOs təɡˈɛðəɹ. ðˌæts ɐ ɡˈʊd sˈIn ðə fˈɔɹkˌæst ɪz ɹˈizənəbᵊl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "4e26e1fa01ba18b8": {
 "id": "o-invprep",
@@ -2373,10 +2354,9 @@
 "5179f41441ad8bea": {
 "id": "newhire-2",
 "kind": "shiftwhy",
-"peak": 0.7,
-"seconds": 9.55,
+"seconds": 8.83,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: tˈɔk ɪt θɹˈu, ʃˈO ɪt, lˈɛt ðˌɛm pɹˈæktəs, tˈɛl ðə mˈænɪʤəɹ. ˈɛniθˌɪŋ mˈɪst: tˈɔk ɪt θɹˈu, ʃˈO ɪt, lˈɛt ðˌɛm pɹˈæktəs, ænd tˈɛl ðə mˈænɪʤəɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "524b19d0fb0c272c": {
 "id": "p24",
@@ -2424,10 +2404,9 @@
 "52ffb86120b18c36": {
 "id": "handoff-2",
 "kind": "shift",
-"peak": 1.04,
-"seconds": 17.54,
+"seconds": 16.85,
 "sounds": "jˌu lˈɜɹn bɹˈɛd ænd bˈAkən ɑɹ lˈO, ænd ðɛɹ ɪz ɐ kˈATəɹɪŋ ˈɔɹdəɹ fɔɹ təmˈɑɹO. wˌɛn dˈʌz ði ˈɛkstɹə pɹˈɛp hˈæpən? wˈʌn. bəfˈɔɹ ðə dˈɪnəɹ ɹˈʌʃ ɪz ɪn fˈʊl swˈɪŋ. tˈu. dˈʊɹɪŋ ðə dˈɪnəɹ ɹˈʌʃ, ɐ lˈɪTᵊl æt ɐ tˈIm, wənˈɛvəɹ ðɛɹ ɪz ɐ ɡˈæp ɪn ðə lˈIn. θɹˈi. ˈæftəɹ klˈOz, wˈʌns ðə dˈɔɹz ɑɹ lˈɑkt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "5309cfdd382ee56f": {
 "id": "s92",
@@ -2490,24 +2469,23 @@
 "55101e47c18aa751": {
 "id": "temps-1",
 "kind": "shiftwhy",
-"peak": 0.68,
-"seconds": 9.62,
+"seconds": 9.8,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: nˈO. tˈɛmp ði ˈækʧəwəl fˈud wɪð ɐ pɹˈOb. ˈɛɹ tˈɛmp ænd ði əkwˈɪpmənt θˈɜɹməstˌæt ɑɹ nˌɑt pɹˈɑdˌʌkt tˈɛmp. ˈOnli tˈɛmp ði ˈækʧəwəl fˈud.",
-"voice": "af_heart"
+"voice": "own"
 },
 "558f8ace99fca279": {
 "id": "program",
 "kind": "game",
-"seconds": 5.72,
+"seconds": 4.88,
 "sounds": "ɐ mˈɑɹkəTɪŋ pɹˈOɡɹˌæm, ɪn ˈɔɹdəɹ. plˈæn. pɹipˈɛɹ. ˈɪmpləmˌɛnt. əvˈæljʊˌAt. ɹˌiˈɪmpləmˌɛnt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "55b172db38891a82": {
 "id": "17",
 "kind": "sub",
-"seconds": 14.62,
+"seconds": 14.68,
 "sounds": "nˈʌmbəɹ sˌɛvəntˈin. mˈIks fˈAməs fˈɪli. ˌɔn ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, stˈAk. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. nˈʌθɪŋ ˈædᵻd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "55f21c925b387feb": {
 "id": "g41",
@@ -2561,17 +2539,16 @@
 "57b17baa04e5e82b": {
 "id": "lastguest-2",
 "kind": "shiftwhy",
-"peak": 0.6,
-"seconds": 12.52,
+"seconds": 11.0,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: pˌʊt ɪt bˈæk təɡˈɛðəɹ kwˈɪkli ænd sˈɜɹv ðˌɛm. ˌɪf ðə slˈIsəɹ ɪz əpˈɑɹt, pˌʊt ɪt bˈæk təɡˈɛðəɹ kwˈɪkli ænd sˈɜɹv ðˌɛm wɪð ɐ smˈIl. klˈinɪŋ ɪt wˈʌn pˈis æt ɐ tˈIm kˈips ɪt wˈʌn pˈis fɹʌm ɹˈɛdi.",
-"voice": "af_heart"
+"voice": "own"
 },
 "5818d291a245b3c7": {
 "id": "44",
 "kind": "sub",
-"seconds": 22.95,
+"seconds": 25.21,
 "sounds": "nˈʌmbəɹ fˈɔɹTi fˈɔɹ. bˈʌfəlˌO ʧˈɪkən. ˌɔn ðə lˈɪd fˈɜɹst: blˈu ʧˈiz dɹˈɛsɪŋ, təmˈATOz. ˌɔn ðə ɡɹˈɪl: ʧˈɪkən. ˌɔn ðə kˈʊkt ʧˈɪkən: fɹˈæŋks ɹˈɛdhˈɑt. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. lˈɛTəs tə fˈɪnəʃ. bˈʌfəlˌO ɪz ðə fˈɔɹTi fˈɔɹ. blˈu ʧˈiz dɹˈɛsɪŋ ænd təmˈATOz ɡˌO ˌɔn ðə lˈɪd fˈɜɹst. fɹˈæŋks ɹˈɛdhˈɑt ɡˈOz ˌɔn ðə kˈʊkt ʧˈɪkən, ðˈɛn ðə ʧˈiz. lˈɛTəs fˈɪnəʃᵻz ɪt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "583e01ec058d08f4": {
 "id": "p27",
@@ -2590,9 +2567,9 @@
 "590ee8da6ae00b21": {
 "id": "wrap-7",
 "kind": "step",
-"seconds": 18.2,
+"seconds": 18.91,
 "sounds": "stˈɛp sˈɛvən. ɹˈOl fˈɔɹwəɹd: bˈɑTəm, sˈId, tˈɑp. bˈOθ hˈændz ˌɔn ðə sˈʌb, fˈɪŋɡəɹz spɹˈɛd wˈId ænd θˈʌmz pˌɜɹpəndˈɪkjələɹ tə ðə sˈʌb, wˌɪʧ ɪz ðə kˈi tə ɐ tˈIt ɹˈOl. ɹˈOl ɪt fˈɔɹwəɹd kwˈɪkli: ðæts ðə bˈɑTəm ʌv ðə sˈʌb, ɹˈOl əɡˈɛn fɔɹ ðə sˈId, ɹˈOl əɡˈɛn fɔɹ ðə tˈɑp. tˈIt, wəðˈWt kɹˈʌʃɪŋ ðə sˈʌb.",
-"voice": "af_heart"
+"voice": "own"
 },
 "5934722fd23cbbb7": {
 "id": "a11",
@@ -2612,9 +2589,9 @@
 "59b95cb58c3d0da7": {
 "id": "pl",
 "kind": "game",
-"seconds": 15.02,
+"seconds": 10.45,
 "sounds": "ɐ pˈi ænd ˈɛl, tˈɑp tə bˈɑTəm. sˈAlz. kˈɔst ʌv ɡˈʊdz: fˈud ænd pˈApəɹ. fəsˈɪləTi: ɹˈɛnt, ɹəpˈɛɹz, jutˈɪləTiz. lˈAbəɹ. ˌɑpəɹˈAʃənz ænd səplˈIz. fˈiz: ɹˈYᵊlti ænd ˈædvəɹtˌIzɪŋ. ˈibɪtdˌɑ, ðə bˈɑTəm lˈIn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "59bb29281e1e5b9b": {
 "id": "p52",
@@ -2711,10 +2688,9 @@
 "5ed9ad24b5c41f8b": {
 "id": "temps-1",
 "kind": "shift",
-"peak": 0.83,
-"seconds": 18.55,
+"seconds": 15.36,
 "sounds": "jˌu ɑɹ lˈɔɡɪŋ ðə mˈɪddˌA tˈɛmpəɹəʧəɹz. ðə wˈɔkɪnz θˈɜɹməstˌæt ɹˈidz θˈɜɹTi ˈAt dəɡɹˈiz. ˌɪz ðæt wˌʌt ɡˈOz ˌɔn ðə lˈɔɡ? wˈʌn. nˈO. tˈɛmp ði ˈækʧəwəl fˈud wɪð ɐ pɹˈOb. tˈu. jˈɛs. θˈɜɹTi ˈAt ɪz ɪnsˈId ðə θˈɜɹTi sˈɪks tə fˈɔɹTi wˈʌn ɹˈAnʤ. θɹˈi. jˈɛs, æz lˈɔŋ æz ðə dˈɔɹ hæz stˈAd ʃˈʌt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "5ee92bbc3c37b59d": {
 "id": "g48",
@@ -2733,10 +2709,9 @@
 "5f1bec7ba225af7f": {
 "id": "grill-2",
 "kind": "shift",
-"peak": 0.83,
-"seconds": 17.37,
+"seconds": 21.52,
 "sounds": "ɐ sˈʌb ɹˈiʧᵻz ðə ɹˈæpəɹ, hˌu ˈɪzᵊnt ʃˈʊɹ wˌʌt ɪt ɪz ænd tˈɜɹnz tʊ ˈæsk ðə ɡˈɛst wˌʌt ðA ˈɔɹdəɹd. wˌʌt ʃˌʊd hæv hˈæpənd? wˈʌn. ðə ɹˈæpəɹ ʃˌʊd ʧˈɛk ðə ɹəsˈit. tˈu. ðˌæts fˈIn. ˈæskɪŋ ðə ɡˈɛst əɡˈɛn ɪz hˌW ju mˌAk ʃˈʊɹ ðə sˈʌb ɪz ɹˈIt. θɹˈi. ˈiʧ stˈAʃən sˈɛz ði ˈɔɹdəɹ tə ðə nˈɛkst wˈʌn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "5f1e6f3ecd9d3251": {
 "id": "f8",
@@ -3137,9 +3112,9 @@
 "6c53457719fdef02": {
 "id": "bag-3",
 "kind": "step",
-"seconds": 16.77,
+"seconds": 18.6,
 "sounds": "stˈɛp θɹˈi. kɹˈis ɪt, ɹˈOl ɪt ˈOvəɹ. plˈAs ðə bˈæɡ lˈOɡO sˈId dˌWn ˌɔn ðə kˈWntəɹ. pˈɪnʧ ðə bˈæɡ əlˈɔŋ ðə tˈɑp ænd pɹˈɛs ɪt ˈɪntu ðə kˈWntəɹ tə mˌAk ɐ kɹˈis. ðˈɛn ɹˈOl ðə sˈʌb ˈOvəɹ ðə kɹˈis tˈɔɹd ðə ɡˈɛst ˌʌntˈɪl ðə lˈOɡO sˈId ɪz ˌʌp. ðə kɹˈis sˈiᵊlz ðə bˈæɡ əɹˈWnd ðə sˈʌb.",
-"voice": "af_heart"
+"voice": "own"
 },
 "6cc8cfe1616a9cc6": {
 "id": "b14",
@@ -3287,9 +3262,9 @@
 "71845c096e6c3711": {
 "id": "64",
 "kind": "sub",
-"seconds": 11.25,
+"seconds": 10.03,
 "sounds": "nˈʌmbəɹ sˈɪksti fˈɔɹ. ɡɹˈɪld pˌɔɹTəbˈɛlə mˈʌʃɹˌum ænd swˈɪs. ˌɔn ðə ɡɹˈɪl: pˌɔɹTəbˈɛlə mˈʌʃɹˌumz, ɡɹˈɪld pˈɛpəɹz, ɡɹˈɪld ˈʌnjᵊnz. swˈɪs mˈɛltᵻd ˌɔn tˈɑp. nˈO stˈAk, nˈO ʧˈɪkən.",
-"voice": "af_heart"
+"voice": "own"
 },
 "71a25c32147d1bb6": {
 "id": "p73",
@@ -3329,10 +3304,9 @@
 "7222006537b8ee9a": {
 "id": "red-2",
 "kind": "shift",
-"peak": 0.83,
-"seconds": 15.91,
+"seconds": 14.05,
 "sounds": "nˈʌθɪŋ wʌz bˈɜɹnd ɔɹ lˈOnd, ðə kˈWnts wɜɹ tˈIpt ɹˈIt, ænd ˈɛvəɹi ˈɪnvˌYs ɪz ˈɪn. ðə ɹəpˈɔɹt ɪz ˈækjəɹət. wˌɛɹ ɪz ði ˈænsəɹ nˈW? wˈʌn. ˌɪn ˌɑpəɹˈAʃənz: hˌW ðə stˈɔɹ ɪz bˈiɪŋ ɹˈʌn. tˈu. wˌɪð ðə səplˈIəɹ. θɹˈi. nˈOhwˌɛɹ. sˌʌm lˈɔs ɪz nˈɔɹmᵊl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "72459506a9279216": {
 "id": "f16",
@@ -3479,9 +3453,9 @@
 "779fcbe66d0de283": {
 "id": "31",
 "kind": "sub",
-"seconds": 14.15,
+"seconds": 13.92,
 "sounds": "nˈʌmbəɹ θˈɜɹTi wˈʌn. kˌæləfˈɔɹnjə ʧˈɪkən ʧˈiz stˈAk. ˌɔn ðə lˈɪd fˈɜɹst: mˈAO, təmˈATOz. ˌɔn ðə ɡɹˈɪl: ʧˈɪkən. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. lˈɛTəs tə fˈɪnəʃ. mˈAO ænd təmˈATOz ˌɔn ðə lˈɪd fˈɜɹst, lˈɛTəs tə fˈɪnəʃ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "77b9c89c65a700e0": {
 "id": "b12",
@@ -3507,9 +3481,9 @@
 "77f51cfc68671182": {
 "id": "steak",
 "kind": "game",
-"seconds": 22.63,
+"seconds": 20.01,
 "sounds": "ɐ nˈʌmbəɹ sˌɛvəntˈin ˌɔn ðə ɡɹˈɪl, ɪn ˈɔɹdəɹ. bɹˈɛd ˌɔn ðə ɡɹˈɪl tə tˈɛmpəɹ. pˈApəɹ tˈɔɹn, ʧˈiz lˈAd ˈWt. ˈʌnjᵊnz dˌWn, æz lˈɔŋ æz ðə bɹˈɛd. pˈɛpəɹz ˌɔn tˈɑp ʌv ði ˈʌnjᵊnz. stˈAk ˌɔn, flˈɪpt, lˈItli sˈɑltᵻd. bɹˈAk fˈɔɹ, bɹˈɪŋ təɡˈɛðəɹ, bɹˈAk fˈɔɹ. ˈʌnjᵊnz ænd pˈɛpəɹz ˌɔn tˈɑp, bɹˈAk ˈAt mˈɔɹ. ʧˈiz ˌɔn tˈɑp, ɐ fjˈu slˈɪts. ˈɑntˌu ðə bɹˈɛd, lˈus bˈɪts skɹˈApt ˌɔn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "77fac1149d39860b": {
 "id": "c8",
@@ -3571,9 +3545,9 @@
 "795803a664efa9d0": {
 "id": "invct",
 "kind": "game",
-"seconds": 17.44,
+"seconds": 16.72,
 "sounds": "ɐ wˈikli ˈɪnvəntˌɔɹi ɪn kɹˈʌnʧtˌIm, ɪn ˈɔɹdəɹ. ɹəvjˈu ðə pˈɜɹʧəs ʤˈɜɹnᵊl. pɹˈɪnt ðə kˈWnt ʃˈit. kˈWnt ðə stˈɔɹ. dˈATə ˈɛntɹi: tˈIp ɪn ðə kˈWnts. sˈAv ænd ɹəvjˈu, fˈɪks ˈɛni məstˈAks. sˈAv ænd klˈOz. pˈOst ˈɪnvəntˌɔɹi. pˈʊl ði ˈækʧəwəl θˌiəɹˈɛTəkᵊl kˈɔst ɹəpˈɔɹt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "797f7a50addef36d": {
 "id": "r7",
@@ -3613,9 +3587,9 @@
 "79c9ce3fc68dd4bd": {
 "id": "wrap-1",
 "kind": "step",
-"seconds": 18.35,
+"seconds": 16.8,
 "sounds": "stˈɛp wˈʌn. fˈɔɹ fˈɪŋɡəɹz ˌʌndəɹnˈiθ, θˈʌmz ˌɔn tˈɑp. slˈId jʊɹ fˈɪŋɡəɹz ˈʌndəɹ ˈiʧ ˈɛnd ʌv ðə sˈʌb ænd pˌʊt jʊɹ θˈʌmz ˌɔn tˈɑp. ˈɔlwˌAz ɡɹˈæb ɪt bI ði ˈɛndz. kˈip ɪt klˈOs tə ðə kˈWntəɹ sˌO ɪt hˈOldz təɡˈɛðəɹ, ænd sˈɛt ɪt ɪn ðə vˈɛɹi sˈɛntəɹ ʌv ðə pˈApəɹ ˌɔn ðə dIˈæɡənᵊl, ði ˈɛndz ʌv ðə sˈʌb mˈæʧt tə ðə kˈɔɹnəɹz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "7a3623bc94ee7a39": {
 "id": "g22",
@@ -3810,10 +3784,9 @@
 "7faea9b20ed8ef02": {
 "id": "forecast-1",
 "kind": "shift",
-"peak": 0.87,
-"seconds": 23.79,
+"seconds": 25.63,
 "sounds": "jˌu ɑɹ ɹˈITɪŋ nˈɛkst wˈiks skˈɛʤˌul. ðə fˈɔɹ wˈik ˈævəɹɪʤ sˈɛz sˌɛvəntˈin θˈWzᵊnd fˈIv hˈʌndɹəd θˈɜɹTi fˈIv dˈɑləɹz. lˈæst jˈɪɹ plˈʌs ɡɹˈOθ sˈɛz sˌɛvəntˈin θˈWzᵊnd fˈɔɹ hˈʌndɹəd nˈIndi tˈu dˈɑləɹz. wˌʌt dˈu ðə tˈu nˈʌmbəɹz tˈɛl ju? wˈʌn. wˈʌn ʌv ðˌɛm ɪz ɹˈɔŋ. tˈu. jˈuz ðə hˈIəɹ wˈʌn, tə bi sˈAf, ænd skˈɛʤˌul ɐn ˈɛkstɹə pˈɜɹsᵊn ˌɔn ˈɛvəɹi ʃˈɪft. θɹˈi. ðˌA əɡɹˈi, sˌO ðə fˈɔɹkˌæst ɪz ɹˈizənəbᵊl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "7fc6afacfc242a65": {
 "id": "l31",
@@ -3833,9 +3806,9 @@
 "80cbe549e9cbbc7c": {
 "id": "43",
 "kind": "sub",
-"seconds": 15.05,
+"seconds": 14.24,
 "sounds": "nˈʌmbəɹ fˈɔɹTi θɹˈi. ʧəpˈOtlA. ˌɔn ðə lˈɪd fˈɜɹst: ʧəpˈOtlA mˈAO. ˌɔn ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, stˈAk. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs, wɪð ʧəpˈOtlA mˈAO ˌɔn ðə lˈɪd bəfˈɔɹ ðə mˈit hˈɪts ðə ɡɹˈɪl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "80ef6a37f710deee": {
 "id": "65-name",
@@ -3897,9 +3870,9 @@
 "81f329a65ebc62d7": {
 "id": "wrap-8",
 "kind": "step",
-"seconds": 15.55,
+"seconds": 16.3,
 "sounds": "stˈɛp ˈAt. fˈɪnəʃ ɪn jʊɹ dˈɑmənənt hˈænd. kˈip ɹˈOlɪŋ ænd bɹˈɪŋ ðə sˈʌb ˈɪntu jʊɹ dˈɑmənənt hˈænd, ˈæŋkəɹɪŋ ðə flˈæp wɪð jʊɹ ˈɪndˌɛks fˈɪŋɡəɹ. ðə sˈʌb ɪz ɹˈæpt nˈitli wɪð ði ˈɛndz tˈʌkt ˈɪn, ænd ðə tˈɑp ʌv ðə sˈʌb ɪz ɪn jʊɹ hˈænd. ˈɔlwˌAz fˈɪnəʃ ɪn jʊɹ dˈɑmənənt hˈænd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "820767d8b68ee5d4": {
 "id": "12-name",
@@ -4125,9 +4098,9 @@
 "886b26e2cae0fb99": {
 "id": "steak-2",
 "kind": "step",
-"seconds": 9.62,
+"seconds": 10.0,
 "sounds": "stˈɛp tˈu. pˈApəɹ tˈɔɹn, ʧˈiz lˈAd ˈWt. tˈɛɹ ðə pˈApəɹ: fˌɪftˈin ˈɪnʧᵻz fɔɹ ɐ ɹˈɛɡjələɹ. lˈA ˈWt ðə ʧˈiz: θɹˈi slˈIsᵻz. ɐ bˈɪɡ kəhˈunə ɡɛts fˈɔɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "88b72e3ed195e541": {
 "id": "i34",
@@ -4146,9 +4119,9 @@
 "89fb7174abc1bc0c": {
 "id": "65",
 "kind": "sub",
-"seconds": 13.63,
+"seconds": 12.75,
 "sounds": "nˈʌmbəɹ sˈɪksti fˈIv. pˌɔɹTəbˈɛlə ʧˈɪkən ʧˈiz stˈAk. ˌɔn ðə ɡɹˈɪl: pˌɔɹTəbˈɛlə mˈʌʃɹˌumz, ɡɹˈɪld pˈɛpəɹz, ɡɹˈɪld ˈʌnjᵊnz, ʧˈɪkən. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs plˈʌs pˌɔɹTəbˈɛlə mˈʌʃɹˌumz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "8a339f681c37d8af": {
 "id": "s16",
@@ -4160,10 +4133,9 @@
 "8a3e37b68e331dae": {
 "id": "steam-1",
 "kind": "shiftwhy",
-"peak": 0.63,
-"seconds": 12.15,
+"seconds": 12.17,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: θɹˈO ðˌɛm ˈWt. bˌæktˈɪɹiə ɡɹˈO fˈæst bətwˈin fˈɔɹTi wˈʌn ænd wˈʌn hˈʌndɹəd θˈɜɹTi fˈIv dəɡɹˈiz. fˈud ðæt hæz spˈɛnt fˈɔɹ ˈWəɹz ɔɹ mˈɔɹ, ɪn tˈOTᵊl, ɪn ðæt zˈOn ɡɛts θɹˈOn ˈWt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "8a88322002959127": {
 "id": "c14",
@@ -4312,9 +4284,9 @@
 "8f5402945ba4a895": {
 "id": "7",
 "kind": "sub",
-"seconds": 13.92,
+"seconds": 13.58,
 "sounds": "nˈʌmbəɹ sˈɛvən. tˈɜɹki ænd pɹˈOvəlˌOn. pɹˈOvəlˌOn, tˈɜɹki. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. wˈʌn ʌv ðə mˈOst pˈɑpjələɹ, wɪð ðə nˈʌmbəɹ θˌɜɹtˈin.",
-"voice": "af_heart"
+"voice": "own"
 },
 "8f5e16845bace702": {
 "id": "e34",
@@ -4424,16 +4396,16 @@
 "92577489a2b3cd7e": {
 "id": "wrap-2",
 "kind": "step",
-"seconds": 13.33,
+"seconds": 13.61,
 "sounds": "stˈɛp tˈu. kˈʌt ɪt, ðˈɛn ʧˈɛk ðə sˈɛntəɹ. kˈʌt ðə sˈʌb ðə wˈA kˈʌTɪŋ ðə sˈʌb ʃˈOz: hˈænd kˈʌpt ˈOvəɹ ðə blˈAd, sˈɔɪŋ ʤˈɛntli, wəðˈWt kˈʌTɪŋ ðə pˈApəɹ. ˈæftəɹ kˈʌTɪŋ, mˌAk ʃˈʊɹ ðə sˈʌb ɪz stˈɪl sˈɛntəɹd ˌɔn ðə pˈApəɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "935f55cf21d50a52": {
 "id": "3",
 "kind": "sub",
-"seconds": 15.44,
+"seconds": 13.9,
 "sounds": "nˈʌmbəɹ θɹˈi. hˈæm ænd pɹˈOvəlˌOn. pɹˈOvəlˌOn, hˈæm. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ðə bˈɑTəm ʌv ði ɪtˈæljən lˈædəɹ. ˌɔn ðə bˈɔɹd ɪt sˈɪts ˈʌndəɹ əmˈɛɹəkᵊn klˈæsɪks.",
-"voice": "af_heart"
+"voice": "own"
 },
 "937afa3ca77a5100": {
 "id": "s103",
@@ -4460,10 +4432,9 @@
 "93e44b7a45e5bbf5": {
 "id": "handoff-1",
 "kind": "shift",
-"peak": 0.93,
-"seconds": 14.89,
+"seconds": 16.2,
 "sounds": "jˌu wˈɔk ɪn tə lˈid ðə klˈOz. ðə dˈAtˌIm ʃˈɪft lˈidəɹ ɪz əbˈWt tə lˈiv. wˌʌt ɪz jʊɹ fˈɜɹst mˈuv? wˈʌn. stˈɑɹt ðə klˈOzɪŋ ʧˈɛklˌɪst ɹˈIt əwˈA, sˌO ðə nˈIt ɡɛts əhˈɛd ʌv ɪtsˈɛlf. tˈu. kˈWnt ðə dɹˈɔɹ. θɹˈi. ˈæsk ðə dˈA lˈid hˌW ðə dˈA wˈɛnt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "93f13fafb4d3dd57": {
 "id": "9-number",
@@ -4482,10 +4453,9 @@
 "94756513a5f830ec": {
 "id": "9",
 "kind": "sub",
-"peak": 0.65,
-"seconds": 19.82,
+"seconds": 20.69,
 "sounds": "nˈʌmbəɹ nˈIn. klˈʌb səpɹˈim. swˈɪs, tˈɜɹki, ɹˈOst bˈif. ðˈɛn mˈIks wˈA. mˈAO ænd bˈAkən ˌɔn ðə lˈɪd. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ðə klˈʌb sˈʌb (ðə nˈʌmbəɹ ˈAt) wɪð ɹˈOst bˈif ɪnstˈɛd ʌv hˈæm ænd swˈɪs ɪnstˈɛd ʌv pɹˈOvəlˌOn. mˈAO ænd bˈAkən ˌɔn ðə lˈɪd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "9477d9c8e66b32cf": {
 "id": "b10",
@@ -4563,9 +4533,9 @@
 "95e251ee103cf74b": {
 "id": "day",
 "kind": "game",
-"seconds": 12.92,
+"seconds": 14.18,
 "sounds": "ɐ dˈA ɪn ðə stˈɔɹ, ɪn ˈɔɹdəɹ. ˈOpᵊn: əkwˈɪpmənt ˌɔn, bɹˈɛd, slˈIsɪŋ. lˈʌnʧ ɹˈʌʃ. mˈɪddˌA ʧˈɛklˌɪst ænd təmˈɑɹOz pɹˈɛp. dˈɪnəɹ ɹˈʌʃ. bɹˈɛd ɹˈækt, stˈɔɹ klˈOzd dˌWn. stˈɔɹ ɹisˈɛt fɔɹ ði ˈOpᵊnəɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "95fc434bd4ad672c": {
 "id": "m23",
@@ -4598,10 +4568,9 @@
 "96d20beee28e5d10": {
 "id": "handoff-1",
 "kind": "shiftwhy",
-"peak": 0.94,
-"seconds": 11.06,
+"seconds": 8.62,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ˈæsk ðə dˈA lˈid hˌW ðə dˈA wˈɛnt. ˈæsk ðə dˈAtˌIm ʃˈɪft lˈidəɹ hˌW ðə dˈA wˈɛnt. jˌu lˈɜɹn ɪf ði ˌæftəɹlˈʌnʧ ʧˈɛklˌɪst ɪz dˈʌn, ænd ɪf ju nˈid ˈɛkstɹə pɹˈɛp.",
-"voice": "af_heart"
+"voice": "own"
 },
 "96e97f69993eced9": {
 "id": "k18",
@@ -4649,9 +4618,9 @@
 "97c84b0c27270c06": {
 "id": "bread",
 "kind": "game",
-"seconds": 13.05,
+"seconds": 12.51,
 "sounds": "ðə bɹˈɛd dˈA, ɪn ˈɔɹdəɹ. pˈæn ðə fɹˈOzən lˈOvz, ˈæftəɹ sˈɛvən pˌiˈɛm. θˈɔ ɪn ðə wˈɔkˌɪn ˌOvəɹnˈIt. pɹˈuf. skˈɔɹ ðə wˈIt lˈOvz. bˈAk tə ɡˈOldən bɹˈWn. kˈul ˌɔn ðə bˈɑTəm ɹˈʌŋz. stˈæk ɪn ɐ pˈɪɹəmˌɪd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "97f4af8d2afbe241": {
 "id": "17-number",
@@ -4684,9 +4653,9 @@
 "988c2e131d420a20": {
 "id": "cogu",
 "kind": "game",
-"seconds": 10.1,
+"seconds": 10.11,
 "sounds": "ði ˈɪnvəntˌɔɹi mˈæθ, ɪn ˈɔɹdəɹ. bəɡˈɪnɪŋ ˈɪnvəntˌɔɹi. plˈʌs pˈɜɹʧəsᵻz. ˈikwᵊlz wˈɜɹkɪŋ ˈɪnvəntˌɔɹi. mˈInəs klˈOzɪŋ ˈɪnvəntˌɔɹi. ˈikwᵊlz kˈɔst ʌv ɡˈʊdz jˈuzd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "98ef4462edf5af86": {
 "id": "o55",
@@ -4769,9 +4738,9 @@
 "9b6eeb8411d63666": {
 "id": "steak-4",
 "kind": "step",
-"seconds": 11.27,
+"seconds": 11.13,
 "sounds": "stˈɛp fˈɔɹ. pˈɛpəɹz ˌɔn tˈɑp ʌv ði ˈʌnjᵊnz. spɹˈɛd zˈɪɹO pYnt sˈɛvən fˈIv ˈWnsᵻz ʌv pˈɛpəɹz tə ðə sˈAm lˈɛŋθ, ˌɔn tˈɑp ʌv ði ˈʌnjᵊnz. ðə pˈɛpəɹz hˈɛlp kˈʊk ænd mˈɛɹənˌAt ði ˈʌnjᵊnz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "9bb249edfa46177d": {
 "id": "r8",
@@ -4790,9 +4759,9 @@
 "9c53ed847f2cbd6c": {
 "id": "wrap-5",
 "kind": "step",
-"seconds": 14.82,
+"seconds": 13.04,
 "sounds": "stˈɛp fˈIv. kwˈɔɹTəɹ tˈɜɹn. swˈɪŋ jʊɹ θˈʌmz bəhˈInd ænd ˈʌndəɹ ðə sˈʌb. wˌɪð ɐ səkjˈʊɹ ɡɹˈɪp ænd jʊɹ θˈʌmz pˌɜɹpəndˈɪkjələɹ tə ðə sˈʌb, jˈuz bˈOθ hˈændz tə ɹˈOl ɪt fˈɔɹwəɹd ɐ kwˈɔɹTəɹ tˈɜɹn. ˌɪt ɪz nˈW ˌɔn ɪts sˈId wɪð jʊɹ fˈɪŋɡəɹz ˌʌndəɹnˈiθ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "9c8cebb0ac2a8f55": {
 "id": "v10",
@@ -4875,9 +4844,9 @@
 "9e4c06ac3927a36b": {
 "id": "13",
 "kind": "sub",
-"seconds": 21.26,
+"seconds": 20.53,
 "sounds": "nˈʌmbəɹ θˌɜɹtˈin. ði əɹˈɪʤənᵊl ɪtˈæljən. pɹˈOvəlˌOn, hˈæm, pɹəʃutˈini, kˌæpəkˈOlə, səlˈɑmi, pˌɛpəɹˈOni. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ðə sˈupəɹ sˈʌb (ðə nˈʌmbəɹ fˈIv) plˈʌs səlˈɑmi ænd pˌɛpəɹˈOni. fˈIv mˈits. wˌɛn ɐ ɡˈɛst sˈɛz “ði ɪtˈæljən,” ðɪs ɪz ɪt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "9e98b37185b1521e": {
 "id": "h2",
@@ -4938,17 +4907,16 @@
 "a07f32591f247158": {
 "id": "red-1",
 "kind": "shift",
-"peak": 0.59,
-"seconds": 15.4,
+"seconds": 18.02,
 "sounds": "ðə wˈikli ɹəpˈɔɹt ʃˈOz tˈɜɹki sˈɛvənti ˈAt pˈWndz ɪn ðə ɹˈɛd. wˌʌt dˈu ju ʧˈɛk fˈɜɹst? wˈʌn. hˌu wʌz ˌɔn ðə slˈIsəɹ fɔɹ ˈiʧ ʃˈɪft ðæt wˈik, ænd hˌW hˈɛvi ðɛɹ pˈɔɹʃənz ɹˈʌn. tˈu. wˈɛðəɹ ðə ɹəpˈɔɹt ɪtsˈɛlf ɪz ɹˈIt. θɹˈi. ˈɔɹdəɹ lˈɛs tˈɜɹki nˈɛkst wˈik.",
-"voice": "af_heart"
+"voice": "own"
 },
 "a1110efc2e1f8496": {
 "id": "sharpen",
 "kind": "game",
-"seconds": 24.45,
+"seconds": 23.33,
 "sounds": "ʃˈɑɹpənɪŋ ðə slˈIsəɹ, ɪn ˈɔɹdəɹ. mˈɛTᵊl mˈɛʃ ɡlˈʌvz ˌɔn. slˈIsəɹ ˈɔf, ʃˈɑɹpᵊnəɹ ətˈæʧt ænd tˈItnd. ˈI pɹətˈɛkʃən ˌɔn. slˈIsəɹ ˌɔn: fˈɜɹst sˈɛTɪŋ, tˈɛn sˈɛkəndz. dˈIᵊl tə zˈɪɹO, slˈIsəɹ ˈɔf, wˈAt fɔɹ ðə blˈAd tə stˈɑp. slˈIsəɹ ˌɔn: sˈɛkənd sˈɛTɪŋ, wˈʌn pYnt fˈIv sˈɛkəndz. ˈɔf, wˈAt, ʃˈɑɹpᵊnəɹ ˈɔf, blˈAd klˈOzd. ˌʌnplˈʌɡ ɪt ænd dˈu ɐ kəmplˈit klˈin. ˈYl: ɐ fjˈu dɹˈɑps ˌɔn ˈiʧ ʃˈæft.",
-"voice": "af_heart"
+"voice": "own"
 },
 "a128f51701a4f73a": {
 "id": "5-number",
@@ -4981,10 +4949,9 @@
 "a196bc05ea6e9cb4": {
 "id": "grill-1",
 "kind": "shiftwhy",
-"peak": 0.51,
-"seconds": 6.13,
+"seconds": 6.71,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: sˈɛnd ðə ɹˈæpəɹ tə hˈɛlp ðə ɡɹˈɪl. dˈOnt lˈɛt ðə ɡɹˈɪl bˈæk ˌʌp. sˈɛnd ðə ɹˈæpəɹ tə hˈɛlp.",
-"voice": "af_heart"
+"voice": "own"
 },
 "a1a8b665148d06df": {
 "id": "a29",
@@ -5031,9 +4998,9 @@
 "a37fd0076e08b276": {
 "id": "wrap-6",
 "kind": "step",
-"seconds": 12.99,
+"seconds": 11.7,
 "sounds": "stˈɛp sˈɪks. fˈOld ɪt ˈɪn, fˈOld ɪt ˈɪn. plˈAs jʊɹ θˈʌm ˌɔn ði ˈɛnd ʌv ðə sˈʌb, ɹˈOl jʊɹ fˈɪŋɡəɹz ˈOvəɹ jʊɹ θˈʌm, ðˈɛn hˈOld ðə fˈOld ɪn plˈAs. ðˌæt tˈʌks ðə pˈApəɹ ænd lˈivz ɐ ɹˈWndᵻd ˈɛnd. ɹəpˈit ˌɔn ði ˈʌðəɹ sˈId.",
-"voice": "af_heart"
+"voice": "own"
 },
 "a3adc6ca71531078": {
 "id": "s14",
@@ -5147,6 +5114,14 @@
 "sounds": "ðə wˈikli ɹəvjˈu. wˈʌn ʃˈit, wˈʌns ɐ wˈik: fˈInd əbˈWt ɐ dˈʌzᵊn nˈʌmbəɹz, ɹˈIt ðˌɛm sˈId bI sˈId wɪð ðə wˈiks bəfˈɔɹ, ænd sˈɜɹkᵊl ðə wˈʌnz tə fˈɪks. fɹˌʌm ðə ɹˈɛʤəstəɹz ɹəpˈɔɹts, fɔɹ lˈæst mˈʌndˌA θɹu sˈʌndˌA. sˈAlz, tˈɪkət kˈWnt, ˈævəɹɪʤ ʧˈɛk. bɹˈɛd, ˈævəɹɪʤ bɹˈɛd pɜɹ dˈA (bɹˈɛd dəvˈIdᵻd bI sˈɛvən), ˈævəɹɪʤ sˈAlz pɜɹ lˈOf. dˈɪskˌWnts ænd kˈupˌɑnz. vˈYdz, ɹˈifˌʌndz, kˈænsᵊld tˈɪkəts. ʃˈɔɹ pˈYnts mˈɛmbəɹz. fɹˌʌm kɹˈʌnʧtˌIm. ˈækʧəwəl fˈud kˈɔst, θˌiəɹˈɛTəkᵊl fˈud kˈɔst, ænd ðə vˈɛɹiəns bətwˈin ðˌɛm. ˈɪnvəntˌɔɹi, ɹəpˈɔɹts, ˈækʧəwəl θˌiəɹˈɛTəkᵊl kˈɔst. ˈækʧəwəl lˈAbəɹ pəɹsˈɛnt. lˈAbəɹ, ɹəpˈɔɹts, dˈAli pˈAɹˌOl kəntɹˈOl. ðˈɛn. lˈIn ðə wˈik ˌʌp nˈɛkst tə ðə wˈiks bəfˈɔɹ ɪt. ðə ʃˈit hˈOldz ˌʌp tə fˈIv. sˈɜɹkᵊl ˈɛni nˈʌmbəɹ ðæt nˈidz wˈɜɹk, ænd ɪmpɹˈuv ɪt dˈʊɹɪŋ ðə wˈik jʊɹ ˈɪn.",
 "voice": "af_heart"
 },
+"a868ae1b81ace1ac": {
+"id": "o-forecast",
+"kind": "card",
+"peak": 0.82,
+"seconds": 112.46,
+"sounds": "fˈɔɹkˌæst ðə wˈiks sˈAlz. ˈɛvəɹi skˈɛʤˌul stˈɑɹts wɪð wˈʌn nˈʌmbəɹ: wˌʌt ju ɪkspˈɛkt tə sˈɛl. lˈAbəɹ ɪz ðə stˈɔɹz sˈɛkənd hˈIɪst kˈɔst, ænd ɪt ʃˌʊd nˈɛvəɹ bi ɐ səɹpɹˈIz. tˈu wˈAz tə ɡɛt ðə nˈʌmbəɹ. ðə fˈɔɹ wˈik ˈævəɹɪʤ. ˈæd ðə lˈæst fˈɔɹ wˈiks ʌv sˈAlz. dəvˈId bI fˈɔɹ. ˌɪn ðə vˈɪdiO ðæt kˈʌmz tə sˌɛvəntˈin θˈWzᵊnd fˈIv hˈʌndɹəd θˈɜɹTi fˈIv dˈɑləɹz. lˈæst jˈɪɹ plˈʌs ɡɹˈOθ. tˈAk ðə sˈAm wˈik lˈæst jˈɪɹ ænd ˈæd ðə pəɹsˈɛnt sˈAlz ɑɹ ˌʌp. jˌʊɹ fɹˌænʧˌIzˈi hæz ðæt pəɹsˈɛnt. sˌɪkstˈin θˈWzᵊnd sˈɪks hˈʌndɹəd fˈɪfti nˈIn dˈɑləɹz ænd sˈɛvən sˈɛnts plˈʌs fˈIv pəɹsˈɛnt (ˈAt hˈʌndɹəd θˈɜɹTi tˈu dˈɑləɹz ænd nˈIndi fˈIv sˈɛnts) ɪz sˌɛvəntˈin θˈWzᵊnd fˈɔɹ hˈʌndɹəd nˈIndi tˈu dˈɑləɹz ænd tˈu sˈɛnts. bˈOθ lˈænd klˈOs təɡˈɛðəɹ. ðˌæts ɐ ɡˈʊd sˈIn ðə fˈɔɹkˌæst ɪz ɹˈizənəbᵊl. ðˈɛn əʤˈʌst fɔɹ wˌʌt ju nˈO. tˈIm ʌv jˈɪɹ: sˈizᵊnz, hˈɑlədˌAz, stˈudᵊnts əɹˈIvɪŋ ɔɹ lˈivɪŋ. wˈɛðəɹ: lˈʊk æt ðə tˈɛn dˈA fˈɔɹkˌæst. ˌɪt wɪl ʧˈAnʤ, bˌʌt ɪt bˈits ɡˈOɪŋ ɪn blˈInd. kəmjˈunəTi əvˈɛnts: ɐ hˈI skˈul fˈʊtbˌɔl ɡˈAm, ɐ fˈɛɹ, ɐ ʧˈɛɹəTi fˈʌŋkʃən. lˈɑɹʤ kˈATəɹɪŋ ˈɔɹdəɹz ðæt ɑɹ ˈWt ʌv ði ˈɔɹdᵊnˌɛɹi. kɹˈʌnʧtˌIm kæn fˈɔɹkˌæst fɔɹ ju. ðə tɹˈAnɪŋ wˈɑnts ju tə nˈO ðə mˈæθ bəhˈInd ɪt ˈɛniwˌA. ˌɪt kˈɔlz ðɪs “nˈOɪŋ ðə lˈɔŋ dəvˈɪʒən.” ɐ stˈɔɹ ðæt ʤˈʌst ˈOpᵊnd. bˈOθ wˈAz nˈid sˈAlz ju hæv ˌɔlɹˈɛdi mˌAd. ɐ nˈu stˈɔɹ hæz nˈO lˈæst mˈʌnθ ænd nˈO lˈæst jˈɪɹ, ænd ðə tɹˈAnɪŋ dˈʌzᵊnt kˈʌvəɹ ðˈæt. sˌO ðɪs pˈɑɹt ɪz pɹˈæktəs, nˌɑt ðə tɹˈAnɪŋz mˈɛθəd. stˈɑɹt wɪð ɐ nˈʌmbəɹ sˈʌmwˌʌn ɡˈɪvz ju. ˈæsk jʊɹ ʤˈɛnəɹəl mˈænɪʤəɹ ɔɹ fɹˌænʧˌIzˈi wˌʌt ðA ɪkspˈɛkt ðə dˈA tə sˈɛl. plˈæn fɹʌm ɪt ðə jˈuʒəwəl wˈA. dɹˈɔ ðə kˈʌvəɹɪʤ ʧˈɑɹt, kˈip ðə tˈu ɹˈulz, wˈɜɹk ˈWt ðə lˈAbəɹ pəɹsˈɛnt. ðˈɛn ʧˈɛk ɪt əɡˈɛnst ðə fˈɜɹst ɹˈiᵊl dˈA. sˈOld lˈɛs ðən ði ˈɛstəmˌAt? sˈOld mˈɔɹ? ðˌæt ɪz jʊɹ fˈɜɹst pˈis ʌv hˈɪstəɹi. ˈæsk ðə tɹˈAnɪŋz lˌʊkbˈæk kwˈɛsʧᵊnz ˈæftəɹ ˈɛvəɹi dˈA ʌv ðə fˈɜɹst wˈik, nˌɑt ˈOnli æt ði ˈɛnd ʌv ɪt.",
+"voice": "af_heart"
+},
 "a8a324b77fed9ce3": {
 "id": "n20",
 "kind": "lesson",
@@ -5255,9 +5230,9 @@
 "aa43e75393723d05": {
 "id": "5",
 "kind": "sub",
-"seconds": 16.68,
+"seconds": 14.99,
 "sounds": "nˈʌmbəɹ fˈIv. ðə sˈupəɹ sˈʌb. pɹˈOvəlˌOn, hˈæm, pɹəʃutˈini, kˌæpəkˈOlə. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ʤˈɜɹzi ʃˈɔɹz fˈAvəɹət (ðə nˈʌmbəɹ tˈu) plˈʌs pɹəʃutˈini. θɹˈi mˈits.",
-"voice": "af_heart"
+"voice": "own"
 },
 "aa5d4ec54a64789f": {
 "id": "s78",
@@ -5277,10 +5252,9 @@
 "aaf623aa379d64ea": {
 "id": "walkin-1",
 "kind": "shift",
-"peak": 0.79,
-"seconds": 17.2,
+"seconds": 14.73,
 "sounds": "ˌɪts mˌɪdˌæftəɹnˈun. ðə tˈim ɪz spɹˈɛd ˈWt ˌɔn ðə mˈɪddˌA ʧˈɛklˌɪst. ɐ ɡˈɛst wˈɔks ˈɪn. wˌʌt hˈæpənz? wˈʌn. huˈɛvəɹ ɪz klˈOsɪst sˈɜɹvz ðˌɛm, ænd ðə ɹˈɛst kˈip wˈɜɹkɪŋ. tˈu. ˈɛvɹiwən stˈɑps ænd kˈʌmz tə ðə fɹˈʌnt lˈIn. θɹˈi. ðˌA wˈAt ɐ mˈOmᵊnt wˌIl tˈæsks ɡɛt fˈɪnəʃt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "ab3edbb581753ea0": {
 "id": "e4",
@@ -5457,25 +5431,23 @@
 "b05663a6b7322ea5": {
 "id": "newhire-1",
 "kind": "shiftwhy",
-"peak": 0.56,
-"seconds": 13.92,
+"seconds": 12.75,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: əwˈA fɹʌm ɡˈɛsts fˈɜɹst, ðˈɛn bəsˈId ju ˌɔn ðə lˈIn. pɹˈæktəs ʃˈɪfts: ðA dˈu ɪt, fˈɜɹst əwˈA fɹʌm ɡˈɛsts, ðˈɛn sˈId bI sˈId wɪð ju ˌɔn ðə lˈIn fɔɹ wˈʌn tə tˈu ˈWəɹz. kˈOʧ pəlˈItli, ænd stˈɛp ɪn wˌɛn nˈidᵻd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b0cfb7f1ba484d35": {
 "id": "steam-2",
 "kind": "shift",
-"peak": 0.61,
-"seconds": 19.68,
+"seconds": 17.66,
 "sounds": "jˌu hˈit ɐ nˈu bˈæʧ. wˌʌt tˈɛmpəɹəʧəɹz dˈʌz ɪt nˈid? wˈʌn. wˈʌn hˈʌndɹəd θˈɜɹTi fˈIv dəɡɹˈiz ɪnsˈId, ðˈɛn hˈOld æt wˈʌn hˈʌndɹəd twˈɛnti. tˈu. stˈimɪŋ ænd hˈɑt tə ðə tˈʌʧ ˈɔl ðə wˈA θɹˈu, ðˈɛn ˈɪntu ðə stˈim tˈAbᵊl. θɹˈi. wˈʌn hˈʌndɹəd sˈɪksti fˈIv dəɡɹˈiz ɪnsˈId fɔɹ fˌɪftˈin sˈɛkəndz, ðˈɛn hˈOld æt wˈʌn hˈʌndɹəd θˈɜɹTi fˈIv.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b1261003e06d7329": {
 "id": "ordct",
 "kind": "game",
-"seconds": 14.42,
+"seconds": 14.5,
 "sounds": "plˈAsɪŋ ɐn ˈɔɹdəɹ ɪn kɹˈʌnʧtˌIm, ɪn ˈɔɹdəɹ. kɹiˈAt vˈɛndəɹ ˈɔɹdəɹ. pˈɪk ðə vˈɛndəɹ ænd ðə dəlˈɪvəɹi dˈAt. tˈIp ɐ kwˈɑntəTi fɔɹ ˈiʧ pɹˈɑdˌʌkt. ˈæd səlˈɛktᵻd pɹˈɑdˌʌkts. ɹəvjˈu ɪt, ænd ɹətɹˈiv ˈɛniθˌɪŋ mˈɪst. pɹipˈɛɹ ˈɔɹdəɹ. səbmˈɪt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b1527571766c6ac6": {
 "id": "s22",
@@ -5487,10 +5459,9 @@
 "b18bdae404432d0c": {
 "id": "55",
 "kind": "sub",
-"peak": 0.96,
-"seconds": 17.47,
+"seconds": 16.74,
 "sounds": "nˈʌmbəɹ fˈɪfti fˈIv. ðə bˈɪɡ kəhˈunə ʧˈɪkən. ˌɔn ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, ɡɹˈɪld pˈɛpəɹz, mˈʌʃɹˌumz, hˌɑləpˈAnjOz, ʧˈɪkən. ˈɛkstɹə wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs plˈʌs mˈʌʃɹˌumz, hˌɑləpˈAnjOz ænd ˈɛkstɹə ʧˈiz: fˈɔɹ slˈIsᵻz ˌɔn ɐ ɹˈɛɡjələɹ, nˌɑt θɹˈi.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b1b481f77e24a057": {
 "id": "p17",
@@ -5608,9 +5579,9 @@
 "b727e415fc25b22c": {
 "id": "open2",
 "kind": "game",
-"seconds": 16.69,
+"seconds": 15.23,
 "sounds": "ɐn ˈOpᵊnɪŋ, ɪn ˈɔɹdəɹ. ˈɔl ði əkwˈɪpmənt ˌɔn. stɹˈɛʧ ˈɔl ðə bɹˈɛd. kˈʊkiz ˈɪn, wˈʌns ði ˈʌvᵊn ɪz hˈɑt. mˈitbˌɔlz ænd sˈɔs ˌɔn ðə ɡɹˈɪl. slˈIs ði ˈʌnjᵊnz ænd lˈɛTəs. slˈIs ðə təmˈATOz, wˈɑʧɪŋ ðə bˈAkən ænd bɹˈɛd. mˈit kˈAs ænd tˈi ˈɜɹnz sˈɛt, ɡɹˈɪl tˈɑp klˈind.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b72d30cfe66d0d7d": {
 "id": "8-name",
@@ -5622,9 +5593,9 @@
 "b7363385e37f309a": {
 "id": "bag-1",
 "kind": "step",
-"seconds": 23.6,
+"seconds": 23.28,
 "sounds": "stˈɛp wˈʌn. pˈɑp ðə bˈæɡ fˈɔɹwəɹd. pɹˈɛs dˌWn wɪð jʊɹ fˈɪŋɡəɹz ˌɔn ðə stˈæk ʌv bˈæɡz ɐ fjˈu ˈɪnʧᵻz fɹʌm ði ˈOpᵊn ˈɛnd, wˌɪʧ ˈOpᵊnz ðə tˈɑp bˈæɡ ʤˈʌst ɪnˈʌf tə slˈId jʊɹ θˈʌm ˈɪn. pɹˈɛs jʊɹ θˈʌm əɡˈɛnst jʊɹ pˈYntəɹ ænd mˈɪdᵊl fˈɪŋɡəɹz ænd lˈɪft ðə bˈæɡ. ɪkstˈɛnd jʊɹ ˈɑɹm ænd flˈɪk jʊɹ ɹˈɪst sˌO ðə bˈæɡ pˈɑps ˈOpᵊn. ˈɔlwˌAz pˈɑp ɪt fˈɔɹwəɹd, wˌɛɹ ɡˈɛsts kæn sˈi ænd hˈɪɹ ɪt, nˈɛvəɹ dˌWn ɔɹ bˈæk.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b754a1f73f5d6338": {
 "id": "p47",
@@ -5636,9 +5607,9 @@
 "b75e84d1a549b192": {
 "id": "11",
 "kind": "sub",
-"seconds": 16.12,
+"seconds": 15.07,
 "sounds": "nˈʌmbəɹ əlˈɛvᵊn. stˈɪkbˌɔl spˈɛʃᵊl. pɹˈOvəlˌOn, hˈæm, səlˈɑmi. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ʤˈɜɹzi ʃˈɔɹz fˈAvəɹət (ðə nˈʌmbəɹ tˈu) wɪð səlˈɑmi ɪnstˈɛd ʌv kˌæpəkˈOlə.",
-"voice": "af_heart"
+"voice": "own"
 },
 "b7db77c8f8725d3b": {
 "id": "66-name",
@@ -5727,10 +5698,9 @@
 "bbd05aa3e8a5c143": {
 "id": "newhire-2",
 "kind": "shift",
-"peak": 0.65,
-"seconds": 17.78,
+"seconds": 17.84,
 "sounds": "ˌɔn ðɛɹ kˈɑnfədᵊns ʃˈɪft ju wˈɑʧ ðˌɛm wˈɜɹk ænd tˈɪk ðə lˈɪst. ðˌA mˈɪs ɐ stˈɛp. wˌʌt dˈu ju dˈu əbˈWt ɪt? wˈʌn. tˈɔk ɪt θɹˈu, ʃˈO ɪt, lˈɛt ðˌɛm pɹˈæktəs, tˈɛl ðə mˈænɪʤəɹ. tˈu. tˈɪk ɪt ˈɛniwˌA. ðˌA mˈOstli hæd ɪt. θɹˈi. tˈAk ðˌɛm ˈɔf ðə stˈAʃən ænd stˈɑɹt ðə tɹˈAnɪŋ ˈOvəɹ fɹʌm ði ˌɪntɹədˈʌkʃən ʃˈɪft.",
-"voice": "af_heart"
+"voice": "own"
 },
 "bc0a6620c14ed743": {
 "id": "10-number",
@@ -5921,9 +5891,9 @@
 "c14b1b696d9a00fe": {
 "id": "tub",
 "kind": "game",
-"seconds": 17.68,
+"seconds": 16.82,
 "sounds": "sˈʌb ɪn ɐ tˈʌb, ɪn ˈɔɹdəɹ. dˈɛli ʃˈit dˌWn, ʧˈiz lˈAd flˈæt. hˈæm ænd pɹəʃutˈini, flˈæt ˌɔn ðə ʧˈiz. ɹˈWnd mˈits, dIˈæɡᵊnəli ˌɔn tˈɑp. ɹˈOl ɪt nˈit ænd tˈIt. kˈʌt fˈIv tˈImz, sˈɪks pˈisᵻz. lˈɛTəs ɪn ðə tˈʌb, pˈisᵻz ˌɔn tˈɑp. spɹˈɪŋkəl ɪt, klˈOz ðə lˈɪd, fˈɔɹk ænd nˈIf.",
-"voice": "af_heart"
+"voice": "own"
 },
 "c21b4c9adcb0f154": {
 "id": "p63",
@@ -5970,10 +5940,9 @@
 "c3325b21d5cd1622": {
 "id": "handoff-2",
 "kind": "shiftwhy",
-"peak": 1.03,
-"seconds": 13.62,
+"seconds": 11.99,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: bəfˈɔɹ ðə dˈɪnəɹ ɹˈʌʃ ɪz ɪn fˈʊl swˈɪŋ. dˈu ˈɛkstɹə pɹˈɛp bəfˈɔɹ ðə dˈɪnəɹ ɹˈʌʃ ɪz ɪn fˈʊl swˈɪŋ: bɹˈɛd, bˈAkən, pɹˈOdˌus. sˈɛt ˌʌp ðə kˈATəɹɪŋ bˈɑksᵻz, ænd ɹˈIt ðæt pɹˈɛp ˌɔn ðə pɹədˈʌkʃən pɹˈO ʧˈɑɹt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "c360dd20ac733712": {
 "id": "s60",
@@ -5992,9 +5961,9 @@
 "c39a3d6b441f15b3": {
 "id": "bag-4",
 "kind": "step",
-"seconds": 21.15,
+"seconds": 21.08,
 "sounds": "stˈɛp fˈɔɹ. twˈɪst ɪt, mˈɑɹk ɪt. fˌɔɹ ɹˈɛɡjələɹz, mˈɪniz ænd kˈɪdz mˈilz, ˈæd ɐ twˈɪst ˈæftəɹ ðə sˈʌb ɪz ɹˈOld ˈOvəɹ. kˈip ɐ mˈɑɹkəɹ hˈændi: mˈɑɹk ðə nˈʌmbəɹ ʌv ðə sˈʌb ˌɔn ðə bˈæɡ wˌɛn ðɛɹ ɑɹ mˈʌltəpᵊl sˈʌbz ˌɔn ɐn ˈɔɹdəɹ, ænd ˈɔlwˌAz mˈɑɹk ðə nˈAm fɔɹ ɐ fˈOn, ˌɑnlˈIn ɔɹ kˈATəɹɪŋ ˈɔɹdəɹ. bˈæɡz kæn bi mˈɑɹkt əhˈɛd wˌIl ðə sˈʌbz ɑɹ bˈiɪŋ slˈIst ænd spɹˈɪŋkəld.",
-"voice": "af_heart"
+"voice": "own"
 },
 "c3b9971ecb40ef73": {
 "id": "e14",
@@ -6043,17 +6012,16 @@
 "c4aadc3d2201d6c5": {
 "id": "cut-2",
 "kind": "step",
-"seconds": 16.61,
+"seconds": 16.54,
 "sounds": "stˈɛp tˈu. hˌW mˈɛni pˈisᵻz. mˈɪniz ɪn hˈæf, ɹˈɛɡjələɹz ɪn hˈæf, ʤˈIənts ɪn kwˈɔɹTəɹz. dˈOnt ˈæsk hˌW ðA wˈɑnt ɪt kˈʌt. ˌɪf ɐ ɡˈɛst ˈæsks fɔɹ sˈɪks, kˈʌt ɪt ɪn hˈæf ænd ˈiʧ hˈæf ɪn θˈɜɹdz. fˌɔɹ ˈAt, kˈʌt kwˈɔɹTəɹz ænd ðˈɛn ˈiʧ kwˈɔɹTəɹ ɪn hˈæf. tˈAk ðə mˈOmᵊnt tə mˌAk ðə pˈisᵻz ˈikwᵊl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "c4bb00f078aba35b": {
 "id": "cash-2",
 "kind": "shiftwhy",
-"peak": 0.53,
-"seconds": 8.56,
+"seconds": 9.74,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: tˈɛl ðə mˈænɪʤəɹ, sˌO ðA kæn mˌAk ɐ dɹˈɑp. kˈip ðə dɹˈɔɹ lˈO. wˌɛn bˈɪlz bˈɪld ˌʌp, tˈɛl ðə mˈænɪʤəɹ sˌO ðA kæn mˌAk ɐ dɹˈɑp.",
-"voice": "af_heart"
+"voice": "own"
 },
 "c5315bbbbe7eba3a": {
 "id": "f10",
@@ -6192,10 +6160,9 @@
 "ca152369ceaa131a": {
 "id": "short-1",
 "kind": "shiftwhy",
-"peak": 0.93,
-"seconds": 12.92,
+"seconds": 11.78,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: bˈɛst pˈipᵊl ɪn ðɛɹ bˈɛst spˈɑts, ænd ɹˈʌn ðə lˈIn. ˈAsᵻz ɪn ðɛɹ plˈAsᵻz: æt ðə stˈɑɹt ʌv ɐ ɹˈʌʃ jʊɹ bˈɛst pˈipᵊl ɡˌO ɪn ðɛɹ bˈɛst spˈɑts. ðə slˈIsəɹ sˈɛts ðə pˈAs ænd wˈɑʧᵻz ðə hˈOl lˈIn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "ca665ac954ac1a7b": {
 "id": "f6",
@@ -6242,9 +6209,9 @@
 "cbe7dc70adf6fd7f": {
 "id": "steak-8",
 "kind": "step",
-"seconds": 11.8,
+"seconds": 11.57,
 "sounds": "stˈɛp ˈAt. ʧˈiz ˌɔn tˈɑp, ɐ fjˈu slˈɪts. lˈA ðə slˈIsᵻz ʌv ʧˈiz ˌɔn tˈɑp ʌv ðə stˈAk tə mˈɛlt, ænd kˈʌt ɐ fjˈu slˈɪts ɪn ðə ʧˈiz sˌO ɪt mˈɛlts fˈæstəɹ. dˈOnt ˌOvəɹkˈʊk ðə stˈAk wˌIl ju wˈAt fɔɹ ɪt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "cbf0ad1d852248ed": {
 "id": "44-name",
@@ -6393,10 +6360,9 @@
 "ceffced6af1b6e8c": {
 "id": "newhire-1",
 "kind": "shift",
-"peak": 0.59,
-"seconds": 17.58,
+"seconds": 17.55,
 "sounds": "ɐ nˈu tˈim mˈɛmbəɹ ɪz lˈɜɹnɪŋ tə spɹˈɪŋkəl tədˈA. ˌɪt ɪz ðɛɹ fˈɜɹst pɹˈæktəs ʃˈɪft. wˌɛɹ dˈu ðA stˈɑɹt? wˈʌn. ˌɔn ðə fɹˈʌnt lˈIn, dˈʊɹɪŋ lˈʌnʧ. tˈu. ˌɪn ðə bˈæk, wˈɑʧɪŋ ðə spɹˈɪŋkᵊlɪŋ vˈɪdiO ˌʌntˈɪl ðA kæn dəskɹˈIb ˈɛvəɹi stˈɛp. θɹˈi. əwˈA fɹʌm ɡˈɛsts fˈɜɹst, ðˈɛn bəsˈId ju ˌɔn ðə lˈIn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "cf653a78df0dfa30": {
 "id": "v4",
@@ -6422,25 +6388,16 @@
 "d08d90c658774a25": {
 "id": "lastguest-1",
 "kind": "shiftwhy",
-"peak": 0.59,
-"seconds": 12.96,
+"seconds": 13.77,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: mˌAk ɪt, ænd klˈin ðə ɡɹˈɪl əɡˈɛn ˈæftəɹ. jˌu sˈɜɹv ɡˈɛsts ɹˈIt ˌʌp tə klˈOzɪŋ tˈIm. ɐ hˈɑt sˈʌb ˌɔn ɐ pɹˌiklˈind ɡɹˈɪl kˈʊks fˈæst, ænd ɐ ɡɹˈɪl ɪz ˈizi tə klˈin əɡˈɛn ˈæftəɹ wˈʌn ɔɹ tˈu sˈʌbz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "d14ef1c8355328b8": {
 "id": "8",
 "kind": "sub",
-"peak": 0.57,
-"seconds": 15.86,
+"seconds": 17.29,
 "sounds": "nˈʌmbəɹ ˈAt. klˈʌb sˈʌb. pɹˈOvəlˌOn, hˈæm, tˈɜɹki. ðˈɛn mˈIks wˈA. mˈAO ænd bˈAkən ˌɔn ðə lˈɪd. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. hˈæm ænd tˈɜɹki, wɪð mˈAO ænd bˈAkən ˌɔn ðə lˈɪd ˌɔTəmˈæTəkᵊli.",
-"voice": "af_heart"
-},
-"d15b4b4c55e1b6bc": {
-"id": "o-forecast",
-"kind": "card",
-"seconds": 73.75,
-"sounds": "fˈɔɹkˌæst ðə wˈiks sˈAlz. ˈɛvəɹi skˈɛʤˌul stˈɑɹts wɪð wˈʌn nˈʌmbəɹ: wˌʌt ju ɪkspˈɛkt tə sˈɛl. lˈAbəɹ ɪz ðə stˈɔɹz sˈɛkənd hˈIɪst kˈɔst, ænd ɪt ʃˌʊd nˈɛvəɹ bi ɐ səɹpɹˈIz. tˈu wˈAz tə ɡɛt ðə nˈʌmbəɹ. ðə fˈɔɹ wˈik ˈævəɹɪʤ. ˈæd ðə lˈæst fˈɔɹ wˈiks ʌv sˈAlz. dəvˈId bI fˈɔɹ. ˌɪn ðə vˈɪdiO ðæt kˈʌmz tə sˌɛvəntˈin θˈWzᵊnd fˈIv hˈʌndɹəd θˈɜɹTi fˈIv dˈɑləɹz. lˈæst jˈɪɹ plˈʌs ɡɹˈOθ. tˈAk ðə sˈAm wˈik lˈæst jˈɪɹ ænd ˈæd ðə pəɹsˈɛnt sˈAlz ɑɹ ˌʌp. jˌʊɹ fɹˌænʧˌIzˈi hæz ðæt pəɹsˈɛnt. sˌɪkstˈin θˈWzᵊnd sˈɪks hˈʌndɹəd fˈɪfti nˈIn dˈɑləɹz ænd sˈɛvən sˈɛnts plˈʌs fˈIv pəɹsˈɛnt (ˈAt hˈʌndɹəd θˈɜɹTi tˈu dˈɑləɹz ænd nˈIndi fˈIv sˈɛnts) ɪz sˌɛvəntˈin θˈWzᵊnd fˈɔɹ hˈʌndɹəd nˈIndi tˈu dˈɑləɹz ænd tˈu sˈɛnts. bˈOθ lˈænd klˈOs təɡˈɛðəɹ. ðˌæts ɐ ɡˈʊd sˈIn ðə fˈɔɹkˌæst ɪz ɹˈizənəbᵊl. ðˈɛn əʤˈʌst fɔɹ wˌʌt ju nˈO. tˈIm ʌv jˈɪɹ: sˈizᵊnz, hˈɑlədˌAz, stˈudᵊnts əɹˈIvɪŋ ɔɹ lˈivɪŋ. wˈɛðəɹ: lˈʊk æt ðə tˈɛn dˈA fˈɔɹkˌæst. ˌɪt wɪl ʧˈAnʤ, bˌʌt ɪt bˈits ɡˈOɪŋ ɪn blˈInd. kəmjˈunəTi əvˈɛnts: ɐ hˈI skˈul fˈʊtbˌɔl ɡˈAm, ɐ fˈɛɹ, ɐ ʧˈɛɹəTi fˈʌŋkʃən. lˈɑɹʤ kˈATəɹɪŋ ˈɔɹdəɹz ðæt ɑɹ ˈWt ʌv ði ˈɔɹdᵊnˌɛɹi. kɹˈʌnʧtˌIm kæn fˈɔɹkˌæst fɔɹ ju. ðə tɹˈAnɪŋ wˈɑnts ju tə nˈO ðə mˈæθ bəhˈInd ɪt ˈɛniwˌA. ˌɪt kˈɔlz ðɪs “nˈOɪŋ ðə lˈɔŋ dəvˈɪʒən.”",
-"voice": "af_heart"
+"voice": "own"
 },
 "d160df403eb0bab7": {
 "id": "d11",
@@ -6452,9 +6409,9 @@
 "d1751d4aea1998e7": {
 "id": "steak-9",
 "kind": "step",
-"seconds": 12.16,
+"seconds": 11.34,
 "sounds": "stˈɛp nˈIn. ˈɑntˌu ðə bɹˈɛd, lˈus bˈɪts skɹˈApt ˌɔn. jˈuz ðə dˈO kˈʌTəɹ tə ɡɛt ˈɔl ʌv ðə stˈAk ˈɑntˌu ðə spˈæʧələ, ænd plˈAs ɪt ˈɑntˌu ðə bɹˈɛd. skɹˈAp ðə lˈus bˈɪts ˈɔf ðə ɡɹˈɪl ænd ˈɑntˌu ðə sˈʌb.",
-"voice": "af_heart"
+"voice": "own"
 },
 "d253de0fb4d662bf": {
 "id": "56-number",
@@ -6550,10 +6507,9 @@
 "d588bb97429fbcdb": {
 "id": "two-2",
 "kind": "shift",
-"peak": 0.6,
-"seconds": 22.54,
+"seconds": 24.76,
 "sounds": "nˈɛkst wˈiks skˈɛʤˌul hæz ˈOnli tˈu tˈim mˈɛmbəɹz ˌɔn fɹʌm tˈu tə fˈɔɹ. nˈO mˈænɪʤəɹ, əsˈɪstᵊnt mˈænɪʤəɹ ɔɹ ʃˈɪft lˈidəɹ. ˌɪz ðæt skˈɛʤˌul ɹˈɛdi tə pˈOst? wˈʌn. jˈɛs. tˈu pˈipᵊl ɑɹ ˌɔn, ænd ðæt ɪz ðə ɹˈul. tˈu. jˈɛs, æz lˈɔŋ æz ɐ mˈænɪʤəɹ kæn bi ɹˈiʧt bI fˈOn ðə hˈOl tˈIm ænd lˈIvz klˈOs bˈI. θɹˈi. nˈO. ɐ mˈænɪʤəɹ ɔɹ ʃˈɪft lˈidəɹ ɪz ˈɔlwˌAz ɪn ðə stˈɔɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "d59511c30a37fb2b": {
 "id": "o62",
@@ -6706,9 +6662,9 @@
 "db4bd95819d31116": {
 "id": "wrap-4",
 "kind": "step",
-"seconds": 12.78,
+"seconds": 11.44,
 "sounds": "stˈɛp fˈɔɹ. ɡɹˈæb, pˈʊl bˈæk. pˌʊt jʊɹ ˈʌðəɹ hˈænd ˌɔn tˈɑp ʌv ðə sˈʌb ænd pˈʊl bˈæk ˌɔn ðə sˈʌb tə səkjˈʊɹ ðə pˈApəɹ. pˈʊlɪŋ bˈæk ɹəlˈisᵻz ðə pˈApəɹ fɹʌm jʊɹ fˈɜɹst hˈænd, ænd ðə pˈApəɹ nˈW kəmplˈitli kˈʌvəɹz ðə sˈʌb.",
-"voice": "af_heart"
+"voice": "own"
 },
 "db76b8a5b2a5a129": {
 "id": "b1",
@@ -6748,9 +6704,9 @@
 "dc91bbd1b5648751": {
 "id": "66",
 "kind": "sub",
-"seconds": 13.06,
+"seconds": 11.13,
 "sounds": "nˈʌmbəɹ sˈɪksti sˈɪks. pˌɔɹTəbˈɛlə ʧˈiz stˈAk. ˌɔn ðə ɡɹˈɪl: pˌɔɹTəbˈɛlə mˈʌʃɹˌumz, ɡɹˈɪld pˈɛpəɹz, ɡɹˈɪld ˈʌnjᵊnz, stˈAk. wˈIt əmˈɛɹəkᵊn mˈɛltᵻd ˌɔn tˈɑp. ðə ʧˈizstˌAk bˈAs plˈʌs pˌɔɹTəbˈɛlə mˈʌʃɹˌumz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "dca37e1aa061b784": {
 "id": "f12",
@@ -6847,10 +6803,9 @@
 "e2472e09b42b2c73": {
 "id": "short-1",
 "kind": "shift",
-"peak": 0.58,
-"seconds": 20.87,
+"seconds": 22.28,
 "sounds": "ˌɪts əlˈɛvᵊn fˈɔɹTi fˈIv ænd ðə lˈʌnʧ ɹˈʌʃ ɪz stˈɑɹTɪŋ. wˈʌn pˈɜɹsᵊn kˈɔld ˈWt. jˌu ɑɹ ˌɔn ðə slˈIsəɹ, ænd ju ɑɹ ðə lˈid. wˌʌt dˈu ju dˈu fˈɜɹst? wˈʌn. stˈɑɹt ˈɛkstɹə pɹˈɛp nˈW, sˌO nˈʌθɪŋ ɹˈʌnz ˈWt lˈATəɹ. tˈu. bˈɛst pˈipᵊl ɪn ðɛɹ bˈɛst spˈɑts, ænd ɹˈʌn ðə lˈIn. θɹˈi. slˈIs æz fˈæst æz ju kæn tə ɡɛt əhˈɛd ʌv ðə lˈIn bəfˈɔɹ ɪt ɡɹˈOz ˈɛni lˈɔŋɡəɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e264d5322bb77cf7": {
 "id": "o-floor",
@@ -6883,10 +6838,9 @@
 "e2c4aaed4fd884f5": {
 "id": "14",
 "kind": "sub",
-"peak": 0.54,
-"seconds": 17.97,
+"seconds": 18.02,
 "sounds": "nˈʌmbəɹ fˌɔɹtˈin. ðə vˈɛʤi. pɹˈOvəlˌOn, swˈɪs, ɡɹˈin bˈɛl pˈɛpəɹz. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. tˈu ʧˈizᵻz ænd ɡɹˈin pˈɛpəɹz, nˈO mˈit. mˈIks wˈA ɪz wˌʌt pˌʊts ði ˈʌnjᵊnz, lˈɛTəs ænd təmˈATOz ˌɔn ɪt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e306eec148911130": {
 "id": "o-prep",
@@ -6926,10 +6880,9 @@
 "e3ba4c54b4b93e0a": {
 "id": "walkin-2",
 "kind": "shiftwhy",
-"peak": 0.95,
-"seconds": 11.46,
+"seconds": 11.91,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: ɹˈæli ðə tˈim əɹˈWnd ðə ʧˈɛklˌɪst. stˈA ˈæktɪv wˌɛn ɪts slˈO. wˌɛn ðə ɹˈʌʃ dˈIz dˌWn, ɹˈæli ðə tˈim əɹˈWnd ðə ʧˈɛklˌɪst. ˌɪf ju stˈɑɹt ɐ tˈæsk, fˈɪnəʃ ðə tˈæsk.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e3f94595b7295d4d": {
 "id": "s77",
@@ -6941,9 +6894,9 @@
 "e413b3ce4d359c8a": {
 "id": "wipe",
 "kind": "game",
-"seconds": 18.2,
+"seconds": 15.65,
 "sounds": "wˈIpɪŋ dˌWn ðə slˈIsəɹ, ɪn ˈɔɹdəɹ. dˈIᵊl klˈɑkwˌIz: blˈAd klˈOzd, slˈIsəɹ ˈɔf. blˈæk nˈɑb lˈus, pˈʊʃəɹ dˈɛk swˈɪŋz ˈOpᵊn. pˈʊʃəɹ dˈɛk, tˈɑp tə bˈɑTəm. blˈAd plˈAt ænd əʤˈʌstəbᵊl dˈɛk, fɹˈʌnt tə bˈæk. ðə sˈId. tˈWᵊl fˈɛd θɹˈu, fɹˈʌnt tə bˈæk. ðə bˈA. dˈɛk bˈæk ɪn plˈAs, nˈɑb tˈIt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e44ce900532a5799": {
 "id": "g42",
@@ -7033,10 +6986,9 @@
 "e5a06455018756e1": {
 "id": "two-2",
 "kind": "shiftwhy",
-"peak": 0.9,
-"seconds": 12.39,
+"seconds": 12.77,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: nˈO. ɐ mˈænɪʤəɹ ɔɹ ʃˈɪft lˈidəɹ ɪz ˈɔlwˌAz ɪn ðə stˈɔɹ. tˈu ɹˈulz nˈɛvəɹ bˈɛnd: æt lˈist tˈu pˈipᵊl, ænd ɐ mˈænɪʤəɹ, əsˈɪstᵊnt mˈænɪʤəɹ ɔɹ ʃˈɪft lˈidəɹ ɪn ðə stˈɔɹ æt ˈɔl tˈImz.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e605ea98e8ab3bad": {
 "id": "n19",
@@ -7106,24 +7058,23 @@
 "e77e4d6c8c0adc44": {
 "id": "two-1",
 "kind": "shiftwhy",
-"peak": 0.84,
-"seconds": 11.63,
+"seconds": 10.58,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: nˈO. nˈɛvəɹ fjˈuəɹ ðən tˈu pˈipᵊl, θɹu klˈOzɪŋ. ˌæt lˈist tˈu pˈipᵊl ɪn ðə stˈɔɹ dˈʊɹɪŋ bˈɪznəs ˈWəɹz ænd θɹu klˈOzɪŋ. ðə stˈɔɹ nˈɛvəɹ klˈOzᵻz wɪð fjˈuəɹ ðən tˈu.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e7eb2cd19d13264f": {
 "id": "bag-2",
 "kind": "step",
-"seconds": 15.24,
+"seconds": 14.97,
 "sounds": "stˈɛp tˈu. twˈɪst ɪt ˈɪntu ðə bˈæɡ. wˌɪð ðə ɹˈæpt sˈʌb ɪn jʊɹ dˈɑmənənt hˈænd, ɡˈɪv ɪt ɐ lˈɪTᵊl twˈɪst æz ɪt fˈɜɹst ɡˈOz ˈɪntu ðə bˈæɡ, kˈipɪŋ ˈɛvəɹiθˌɪŋ ˈOvəɹ ðə kˈWntəɹ. ðə tˈɑp ʌv ðə sˈʌb ɡˈOz ˌɔn ðə tˈɑp ʌv ðə bˈæɡ ænd ðə bˈɑTəm ʌv ðə sˈʌb ˌɔn ðə bˈɑTəm ʌv ðə bˈæɡ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e837ffc9e992d664": {
 "id": "6",
 "kind": "sub",
-"seconds": 16.0,
+"seconds": 14.92,
 "sounds": "nˈʌmbəɹ sˈɪks. ɹˈOst bˈif ænd pɹˈOvəlˌOn. pɹˈOvəlˌOn, ɹˈOst bˈif. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ɹˈOst bˈif kˈʊkt ɪn ðə stˈɔɹ. ði ˈOnli sˈʌb ðæt ɡɛts tˈu ɹˈOz ʌv sˈɔlt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e83da6747d6fd1e7": {
 "id": "13-number",
@@ -7156,9 +7107,9 @@
 "e947e34b0cd0b247": {
 "id": "wrap-Start",
 "kind": "step",
-"seconds": 18.63,
+"seconds": 18.05,
 "sounds": "bəfˈɔɹ ju stˈɑɹt. tˈɛɹ wˈʌn ʃˈit. ɡɹˈæb ðə pˈApəɹ fɹʌm ði ˈɛʤ ʌv ðə ɹˈOl wɪð jʊɹ dˈɑmənənt hˈænd, nˌɑt ðə mˈɪdᵊl, wɪð jʊɹ ˈʌðəɹ hˈænd ˌɔn ðə kˈWntəɹ. pˈʊl ɪt tə ðə lˈɛŋθ fɔɹ ðə sˈʌb ænd tˈɛɹ. mˈɪni ɔɹ kˈɪdz mˈil twˈɛlv ˈɪnʧᵻz, ɹˈɛɡjələɹ fˌɪftˈin, ʤˈIənt twˈɛnti wˈʌn. wˈʌn ʃˈit æt ɐ tˈIm, lˈOɡO sˈId dˌWn.",
-"voice": "af_heart"
+"voice": "own"
 },
 "e95a6692a21d2afb": {
 "id": "26-number",
@@ -7235,9 +7186,9 @@
 "eba06848390b2445": {
 "id": "mw",
 "kind": "game",
-"seconds": 7.33,
+"seconds": 6.43,
 "sounds": "mˈIks wˈA, ɪn ˈɔɹdəɹ. ˈʌnjᵊnz. lˈɛTəs. təmˈATOz. ɹˈɛd wˈIn vˈɪnəɡəɹ. ˈɑləv ˈYl blˈɛnd. əɹˈɛɡənˌO. sˈɔlt.",
-"voice": "af_heart"
+"voice": "own"
 },
 "ec2d2f8baf9b02b7": {
 "id": "l28",
@@ -7278,9 +7229,9 @@
 "ed77f2700d88d725": {
 "id": "2",
 "kind": "sub",
-"seconds": 14.81,
+"seconds": 15.52,
 "sounds": "nˈʌmbəɹ tˈu. ʤˈɜɹzi ʃˈɔɹz fˈAvəɹət. pɹˈOvəlˌOn, hˈæm, kˌæpəkˈOlə. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. hˈæm ænd pɹˈOvəlˌOn (ðə nˈʌmbəɹ θɹˈi) plˈʌs kˌæpəkˈOlə.",
-"voice": "af_heart"
+"voice": "own"
 },
 "ed9bd253493dabdc": {
 "id": "s107",
@@ -7293,17 +7244,16 @@
 "eda8c5dd0152b094": {
 "id": "lto-hotitalian",
 "kind": "sub",
-"peak": 1.23,
-"seconds": 23.47,
+"seconds": 23.3,
 "sounds": "mˈIks hˈɑt ɪtˈæljən. ˌɔn ðə ɡɹˈɪl: hˈæm, səlˈɑmi, pˌɛpəɹˈOni. pɹˈOvəlˌOn mˈɛltᵻd ˌɔn tˈɑp. ˈæftəɹ ðə ɡɹˈɪl: ɡɹˈɪld ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ʧˈɑpt pˈɛpəɹ ɹˈɛlɪʃ. hˈæm, səlˈɑmi ænd pˌɛpəɹˈOni ɡɹˈɪld ænd ʧˈɑpt, pɹˈOvəlˌOn mˈɛltᵻd ˌɔn, ðˈɛn ɡɹˈɪld ˈʌnjᵊnz, lˈɛTəs, təmˈATO ænd pˈɛpəɹ ɹˈɛlɪʃ. lˈɪməTᵻd tˈIm, ænd nˌɑt ɪn ðə ɡɹˈɪl vˈɪdiO, sˌO ˈæsk jʊɹ tɹˈAnəɹ wˌʌt ɡˈOz ˌɔn ðə lˈɪd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "eda98b5b670ba249": {
 "id": "steak-5",
 "kind": "step",
-"seconds": 12.74,
+"seconds": 12.83,
 "sounds": "stˈɛp fˈIv. stˈAk ˌɔn, flˈɪpt, lˈItli sˈɑltᵻd. plˈAs ðə stˈAk ˌɔn ðə ɡɹˈɪl wɪð ðə ɹˌɛdhˈændəld tˈɔŋz, ænd əvˈYd tˈʌʧɪŋ ðə ɹˈɔ mˈit. wˈʌns ɪts ˌɔn, flˈɪp ɪt ænd lˈItli sˈɔlt ɪt. ɐ ɡˈʊd mˈOmᵊnt tə tˈɜɹn ðə bɹˈɛd.",
-"voice": "af_heart"
+"voice": "own"
 },
 "edb56b4179a303ba": {
 "id": "i24",
@@ -7365,10 +7315,9 @@
 "eff1d3a1618278c4": {
 "id": "cash-2",
 "kind": "shift",
-"peak": 0.92,
-"seconds": 12.57,
+"seconds": 11.52,
 "sounds": "bˌI wˈʌn əklˈɑk ðə dɹˈɔɹ ɪz θˈɪk wɪð bˈɪlz. wˌʌt ʃˌʊd ðə kæʃˈɪɹ dˈu? wˈʌn. tˈɛl ðə mˈænɪʤəɹ, sˌO ðA kæn mˌAk ɐ dɹˈɑp. tˈu. mˈuv ði ˈɛkstɹə bˈɪlz ˈʌndəɹ ðə tɹˈA. θɹˈi. lˈiv ɪt ˌʌntˈɪl ðə ɹˈʌʃ ɪz ˈOvəɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "eff23fa03a82eff3": {
 "id": "e6",
@@ -7422,16 +7371,16 @@
 "f108994340e71da8": {
 "id": "steak-6",
 "kind": "step",
-"seconds": 10.2,
+"seconds": 10.95,
 "sounds": "stˈɛp sˈɪks. bɹˈAk fˈɔɹ, bɹˈɪŋ təɡˈɛðəɹ, bɹˈAk fˈɔɹ. wˌɪð ðə ɹˈɛd spˈæʧələ ænd ðə ɹˈɛd dˈO kˈʌTəɹ, bɹˈAk ðə stˈAk fˈɔɹ tˈImz. bɹˈɪŋ ɪt təɡˈɛðəɹ ænd bɹˈAk ɪt fˈɔɹ mˈɔɹ.",
-"voice": "af_heart"
+"voice": "own"
 },
 "f109248c398a863b": {
 "id": "12",
 "kind": "sub",
-"seconds": 15.26,
+"seconds": 14.29,
 "sounds": "nˈʌmbəɹ twˈɛlv. kˈæŋkɹO spˈɛʃᵊl. pɹˈOvəlˌOn, ɹˈOst bˈif, pˌɛpəɹˈOni. ðˈɛn mˈIks wˈA. mˈIks wˈA ɪz ˈʌnjᵊnz, lˈɛTəs, təmˈATOz, ɹˈɛd wˈIn vˈɪnəɡəɹ, ˈɑləv ˈYl blˈɛnd, əɹˈɛɡənˌO, sˈɔlt. ɹˈOst bˈif ænd pɹˈOvəlˌOn (ðə nˈʌmbəɹ sˈɪks) plˈʌs pˌɛpəɹˈOni.",
-"voice": "af_heart"
+"voice": "own"
 },
 "f1e984e475d5c1bb": {
 "id": "6-number",
@@ -7485,10 +7434,9 @@
 "f2c6e23ce607e27e": {
 "id": "red-1",
 "kind": "shiftwhy",
-"peak": 0.6,
-"seconds": 11.0,
+"seconds": 11.91,
 "sounds": "ðə tɹˈAnɪŋz ˈænsəɹ: wˈɛðəɹ ðə ɹəpˈɔɹt ɪtsˈɛlf ɪz ɹˈIt. fˈɜɹst, ɪz ðə ɹəpˈɔɹt ɹˈIt? ˌɪz ɪt ɪksplˈAnəbəl, dˈɪd sˈʌmwˌʌn tˈIp ɐ nˈʌmbəɹ ɹˈɔŋ, ɑɹ ˈɔl ði ˈɪnvˌYsᵻz ɪn ænd ɹˈɛkənsˌIld?",
-"voice": "af_heart"
+"voice": "own"
 },
 "f302dbccb44f2476": {
 "id": "g20",
@@ -7649,9 +7597,9 @@
 "f7c47d5380ff9d7e": {
 "id": "gf",
 "kind": "game",
-"seconds": 19.07,
+"seconds": 17.55,
 "sounds": "ɐ ɡlˌutnfɹˈi kˈOld sˈʌb, ɪn ˈɔɹdəɹ. klˈin ðə slˈIsəɹ ænd kˈWntəɹ. wˈɔʃ hˈændz, fɹˈɛʃ ɡlˈʌvz. pˈɑɹʧmᵊnt pˈApəɹ dˌWn. ˌʌnɹˈæp ðə ɹˈOl, kˈʌt ɪt wɪð ðə ɡlˌutnfɹˈi nˈIf. slˈIs ɪt, sˈAm pˈɔɹʃənz. pˈApəɹ, sˈʌb ænd nˈIf ɡˌO tə ðə spɹˈɪŋkᵊləɹ. fɹˈɛʃ ʃˈit: ɹˈæp ɪt, kˈʌt ɪt wɪð ðə sˈAm nˈIf. lˈAbəl ɪt ʤˌiˈɛf.",
-"voice": "af_heart"
+"voice": "own"
 },
 "f7c6535be822a643": {
 "id": "o67",
@@ -7785,9 +7733,9 @@
 "fbb98b34d8e53b82": {
 "id": "rosemary",
 "kind": "game",
-"seconds": 11.43,
+"seconds": 9.72,
 "sounds": "ɹˈOzmˌɛɹi pˈɑɹm, ɪn ˈɔɹdəɹ. bɹˈɛd fˈʊli pɹˈuft. skˈɔɹ ðə lˈOvz. mˈɪst wɪð wˈɔTəɹ. pˈɑɹməzˌɑn əkɹˈɔs ðə lˈOf, ˈɛndz kˈʌvəɹd. ɹˈOzmˌɛɹi ˌɔn tˈɑp ʌv ðə ʧˈiz. bˈAk æz nˈɔɹmᵊl.",
-"voice": "af_heart"
+"voice": "own"
 },
 "fc884861c6074b9e": {
 "id": "b55",
@@ -7827,10 +7775,9 @@
 "fe520415abb13b83": {
 "id": "cash-1",
 "kind": "shift",
-"peak": 0.71,
-"seconds": 17.34,
+"seconds": 16.56,
 "sounds": "ˌɪts ðə lˈʌnʧ ɹˈʌʃ. ɐ ɡˈɛst pˈAz wɪð ɐ hˈʌndɹəd dˈɑləɹ bˈɪl. hˌW dˈu ju hˈændəl ɪt? wˈʌn. pˌʊt ɪt ɪn ðə dɹˈɔɹ ænd kˈWnt ˈWt ðə ʧˈAnʤ. tˈu. ˈæsk ɪf ðA hæv sˈʌmθˌɪŋ smˈɔləɹ, bəkˈʌz lˈɑɹʤ bˈɪlz slˈO ðə lˈIn dˌWn æt lˈʌnʧ. θɹˈi. ʧˈɛk ɪt, lˈA ɪt ˌɔn ðə dɹˈɔɹ, mˌAk ʧˈAnʤ, ðˈɛn pˌʊt ɪt əwˈA.",
-"voice": "af_heart"
+"voice": "own"
 },
 "fe91d09ee1f5ed51": {
 "id": "o-temps",
@@ -7870,9 +7817,9 @@
 "ff84819e96e2e450": {
 "id": "wrap-3",
 "kind": "step",
-"seconds": 16.97,
+"seconds": 16.04,
 "sounds": "stˈɛp θɹˈi. pˈɪnʧ, pˈʊl ˈOvəɹ, pˈʌnʧ. pˈɪnʧ ðə kˈɔɹnəɹ ʌv ðə pˈApəɹ klˈOsɪst tə ju, θˈʌm ˌʌndəɹnˈiθ ænd fˈɪŋɡəɹz ˌɔn tˈɑp. bɹˈɪŋ ɪt ˈOvəɹ ðə sˈʌb ænd hˈOld ɪt əɡˈɛnst ðə pˈApəɹ ænd ðə kˈWntəɹ wɪð ðə pˈɑlm ʌv jʊɹ hˈænd. ˌɔn ɐ ʤˈIənt, ʧˈɛk ði ˌWtsˈId kˈɔɹnəɹz, sˈɪns ðA sˈʌmtˌImz mˈuv.",
-"voice": "af_heart"
+"voice": "own"
 },
 "ffae3c1e35ee0ee1": {
 "id": "s80",
